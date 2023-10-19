@@ -2,26 +2,28 @@ Welcome to the Nomi-CEu wiki!
 
 This will be expanded in the future, but currently just contains the Contributing Guidelines.
 
+**Only read the parts relevant to you!**
+
 ## Table Of Contents
-**[Part 1: Contributing Information](#part-1-contributing-information)**
-- **[1. Contributing Rules and Guidelines](#section-1-contributing-rules-and-guidelines)**
-  - [1.1. Introduction](#11-introduction) 
-  - [1.2. Setting It Up](#12-setting-it-up)
-  - [1.3. Guidelines](#13-guidelines)
-- **[2. Quest Book Contributing](#section-2-quest-book-contributing)**
-  - [2.1. Introduction](#21-introduction)
-  - [2.2. Development Json Files](#22-development-json-files)
-  - [2.3. Setting It Up](#23-setting-it-up)
-  - [2.4. Guidelines](#24-guidelines)
-- **[3. Script and Config Contributing](#section-3-script-and-config-contributing)**
-  - [3.1. Introduction](#31-introduction)
-  - [3.2. Setting It Up](#32-setting-it-up)
-- **[4. Translation Contributing](#section-4-translation-contributing)**
-  - [4.1. Introduction](#41-introduction)
-  - [4.2. Content Tweaker Translations](#42-content-tweaker-translations)
-  - [4.3. Quest Book Translations](#43-quest-book-translations)
-  - [4.4. Misc Translations](#44-misc-translations)
-- **[5. Template Information](#section-5-template-information)**
+**[Part 1: Contributing Information](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-1:-Contributing-Information)**
+- **[1. Contributing Rules and Guidelines](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-1:-Contributing-Information#section-1-contributing-rules-and-guidelines)**
+  - [1.1. Introduction](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-1:-Contributing-Information#11-introduction) 
+  - [1.2. Setting It Up](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-1:-Contributing-Information#12-setting-it-up)
+  - [1.3. Guidelines](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-1:-Contributing-Information#13-guidelines)
+- **[2. Quest Book Contributing](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-1:-Contributing-Information#section-2-quest-book-contributing)**
+  - [2.1. Introduction](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-1:-Contributing-Information#21-introduction)
+  - [2.2. Development Json Files](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-1:-Contributing-Information#22-development-json-files)
+  - [2.3. Setting It Up](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-1:-Contributing-Information#23-setting-it-up)
+  - [2.4. Guidelines](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-1:-Contributing-Information#24-guidelines)
+- **[3. Script and Config Contributing](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-1:-Contributing-Information#section-3-script-and-config-contributing)**
+  - [3.1. Introduction](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-1:-Contributing-Information#31-introduction)
+  - [3.2. Setting It Up](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-1:-Contributing-Information#32-setting-it-up)
+- **[4. Translation Contributing](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-1:-Contributing-Information#section-4-translation-contributing)**
+  - [4.1. Introduction](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-1:-Contributing-Information#41-introduction)
+  - [4.2. Content Tweaker Translations](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-1:-Contributing-Information#42-content-tweaker-translations)
+  - [4.3. Quest Book Translations](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-1:-Contributing-Information#43-quest-book-translations)
+  - [4.4. Misc Translations](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-1:-Contributing-Information#44-misc-translations)
+- **[5. Template Information](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-1:-Contributing-Information#section-5-template-information)**
 
 <hr>
 
@@ -38,5 +40,5 @@ This will be expanded in the future, but currently just contains the Contributin
   - [6.9. Un-Callable Workflows](#69-un-callable-workflows)
   - [6.10: Typical Usage](#610-typical-usage)
 
-### More to come, especially after the move to GroovyScript & Nomi Labs! 
+**More to come, especially after the move to GroovyScript & Nomi Labs!**
 **Contributions to this file are extremely welcome!**
