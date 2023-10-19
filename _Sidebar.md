@@ -1,1 +1,0 @@
-<p align="center"><img src="https://github.com/Nomi-CEu/Nomi-CEu/assets/103940576/2b5c98c9-2cb6-4d9c-89c7-a75651853ed2" alt="Logo"></p>
