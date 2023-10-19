@@ -14,18 +14,18 @@ If not, please go learn that first, such as from a YouTube Video.
    - Keep your fork's `main` branch in sync with our `main` branch, to allow for easy creating and updating of branches.
 3. **Load up an instance of the current GitHub state.**
    - The easiest way to do this is to download the relevant zip file from the latest automatic build.
-      a. Go to [our commit log](https://github.com/Nomi-CEu/Nomi-CEu/commits/main) on the main branch. Find the newest commit that has a green tick next to it.
+      - Go to [our commit log](https://github.com/Nomi-CEu/Nomi-CEu/commits/main) on the main branch. Find the newest commit that has a green tick next to it.
         - If the newest commit has an orange dot, then wait for approximately 1-5 minutes, and it will be complete (and turn green),
-      b. 
-   - The easiest way to do this is to download the zip file, on our GitHub page.
+      - Click on the green tick, and then click `details` next to the run labelled `[NOT CALLABLE] Test Build Pack / Test Build Pack / Bu...`.
+      - Click on the `Summary` button at the top of the sidebar (on the left).
+      - Download the appropriate artifact (normally, client or MMC).
+      - Extract the zip file.
+      - Import the contained zip file (as the zip is double-zipped) into your favorite launcher.
+   - Another way is to download the zip file, on our GitHub page.
       - Click the Green `Code` Button on the right, above the code display.
       - Click `Download ZIP`.
-      - Import into your favourite launcher.
-   - If applicable, you can also ask a maintainer to run the `Build Pack` Workflow, or download from a previous run.
-      - Click on the workflow run.
-      - Scroll down the bottom, to the artifacts section.
-      - Download the `Built Pack` artifact.
-      - Extract the downloaded zip. Inside, there are three zips, the `client`, `server`, and `lang` zips. Import the `client` zip into your favourite launcher.
+      - Import into your favorite launcher.
+      - This can not import correctly, or show some files incorrectly!
    - If applicable, you can also change your current instance, of the newest Nomi-CEu release, to the GitHub state. Download the relevant files for your contribution, and replace the files in your instance.
       - Be careful with this! Only do this if the other two ways fail, if you are sure in your ability. 
 5. **Add commits**
