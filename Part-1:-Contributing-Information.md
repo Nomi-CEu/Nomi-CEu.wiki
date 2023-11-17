@@ -13,7 +13,12 @@ If not, please go learn that first, such as from a YouTube Video.
    - When merging PRs, we usually Squash Merge, to keep the commit logs and changelogs clean and readable. This means that every PRs should go in a different branch.
    - Keep your fork's `main` branch in sync with our `main` branch, to allow for easy creating and updating of branches.
 3. **Load up an instance of the current GitHub state.**
-   - The easiest way to do this is to download the relevant zip file from the latest automatic build.
+   - ***Download the latest build from our [Nightly Page](https://nightly.link/Nomi-CEu/Nomi-CEu/workflows/testbuildpack/main). (Recommended)***
+      - Go to the [Nightly Page](https://nightly.link/Nomi-CEu/Nomi-CEu/workflows/testbuildpack/main).
+      - Download the appropriate artifact (normally, client or MMC).
+      - Extract the zip file.
+      - Import the contained zip file (as the zip is double-zipped) into your favorite launcher.
+   - You can also get this from our automatic GHA builds (produces same files as above). This may be helpful if the nightly page is inactive, out of date, or down.
       - Go to [our commit log](https://github.com/Nomi-CEu/Nomi-CEu/commits/main) on the main branch. Find the newest commit that has a green tick next to it.
         - If the newest commit has an orange dot, then wait for approximately 1-5 minutes, and it will be complete (and turn green),
       - Click on the green tick, and then click `details` next to the run labelled `[NOT CALLABLE] Test Build Pack / Test Build Pack / Bu...`.
@@ -27,7 +32,7 @@ If not, please go learn that first, such as from a YouTube Video.
       - Import into your favorite launcher.
       - This can not import correctly, or show some files incorrectly!
    - If applicable, you can also change your current instance, of the newest Nomi-CEu release, to the GitHub state. Download the relevant files for your contribution, and replace the files in your instance.
-      - Be careful with this! Only do this if the other two ways fail, if you are sure in your ability. 
+      - Be careful with this! Only do this if the other ways fail, if you are sure in your ability. 
 5. **Add commits**
    - Add commits to implement your fix or feature!
    - It is highly recommended to clone your repo locally, so you can easily make and test changes.
@@ -38,7 +43,7 @@ If not, please go learn that first, such as from a YouTube Video.
    - If you are implementing a big feature, do this earlier, so we can suggest, and implement changes quicker!
 
 ### 1.3: Guidelines
-These are some basic guidelines. Apart from these, please be appropriate, and p
+These are some basic guidelines. Apart from these, please be appropriate, have common sense, and generally be kind.
 1. **Keep your Commits, and Commit Descriptions, free of:**
    - Profanity
    - [Keys](#commit-keys)
