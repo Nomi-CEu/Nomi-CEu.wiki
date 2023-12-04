@@ -16,16 +16,14 @@ If not, please go learn that first, such as from a YouTube Video.
    - ***Download the latest build from our [Nightly Page](https://nightly.link/Nomi-CEu/Nomi-CEu/workflows/testbuildpack/main). (Recommended)***
       - Go to the [Nightly Page](https://nightly.link/Nomi-CEu/Nomi-CEu/workflows/testbuildpack/main).
       - Download the appropriate artifact (normally, client or MMC).
-      - Extract the zip file.
-      - Import the contained zip file (as the zip is double-zipped) into your favorite launcher.
+      - Import the zip file into your favorite launcher.
    - You can also get this from our automatic GHA builds (produces same files as above). This may be helpful if the nightly page is inactive, out of date, or down.
       - Go to [our commit log](https://github.com/Nomi-CEu/Nomi-CEu/commits/main) on the main branch. Find the newest commit that has a green tick next to it.
         - If the newest commit has an orange dot, then wait for approximately 1-5 minutes, and it will be complete (and turn green),
       - Click on the green tick, and then click `details` next to the run labelled `[NOT CALLABLE] Test Build Pack / Test Build Pack / Bu...`.
       - Click on the `Summary` button at the top of the sidebar (on the left).
       - Download the appropriate artifact (normally, client or MMC).
-      - Extract the zip file.
-      - Import the contained zip file (as the zip is double-zipped) into your favorite launcher.
+      - Import the zip file into your favorite launcher.
    - Another way is to download the zip file, on our GitHub page.
       - Click the Green `Code` Button on the right, above the code display.
       - Click `Download ZIP`.
@@ -33,11 +31,11 @@ If not, please go learn that first, such as from a YouTube Video.
       - This can not import correctly, or show some files incorrectly!
    - If applicable, you can also change your current instance, of the newest Nomi-CEu release, to the GitHub state. Download the relevant files for your contribution, and replace the files in your instance.
       - Be careful with this! Only do this if the other ways fail, if you are sure in your ability. 
-5. **Add commits**
+4. **Add commits**
    - Add commits to implement your fix or feature!
    - It is highly recommended to clone your repo locally, so you can easily make and test changes.
    - Make sure that your implementation follows the rules given in that category, if applicable.
-6. **PR it back!**
+5. **PR it back!**
    - In your description, mention discord discussions, issues fixed, etc.
    - Implement suggestions given to your PR.
    - If you are implementing a big feature, do this earlier, so we can suggest, and implement changes quicker!
@@ -63,43 +61,38 @@ Quest Book Editing is probably the easiest, but extremely important, contributio
 
 Make sure you read the [Guidelines](#13-guidelines)! Especially for the quest book, profanity should not be present.
 
-### 2.2: Development Json Files
-Throughout this section, the `Development Json Files` will be mentioned. These are (paths relative to your instance's `minecraft` folder):
-- `/config/betterquesting/saved_quests/NormalQuestsDev.json` for Normal Mode Quest Book Contributions
-- `/config/betterquesting/saved_quests/ExpertQuestsDev.json` for Expert Mode Quest Book Contributions
-
 ### 2.3: Setting it Up
 1. **Read through the steps in [1.2: Setting It Up](#12-setting-it-up). Follow steps 1 and 3.**
    - If you decide to update your instance to the current GitHub state, you will need to update the [Development Json Files](#22-development-json-files), from the GitHub version.
-2. **Edit the QB.**    
+2. **Replace the QB Jsons with the source files** ***(VERY IMPORTANT)***
+   - Replace `DefaultQuests.json` with the files for [normal mode](https://raw.githubusercontent.com/Nomi-CEu/Nomi-CEu/main/overrides/config-overrides/normal/betterquesting/DefaultQuests.json) and [expert mode](https://raw.githubusercontent.com/Nomi-CEu/Nomi-CEu/main/overrides/config-overrides/expert/betterquesting/DefaultQuests.json).
+3. **Edit the QB.**    
    There are two ways to do this:    
 
    i. ***Using BQu's Edit Mode***
    - This is the recommended way to edit the quest book.
    - Go into a world, where you have cheats enabled.
    - Load the relevant Development Json File.
-     - `/bq_admin default load NormalQuestsDev` for Normal Mode
-     - `/bq_admin default load ExpertQuestsDev` for Expert Mode
+     - `/bq_admin default load` for Normal Mode
+     - `/bq_admin default load ExpertQuests` for Expert Mode, or just `/bq_admin default load` if your packmode is expert in that instance
    - Enable Edit Mode. Run `/bq_admin edit true`.
      - See [this wiki page](https://github.com/Funwayguy/BetterQuesting/wiki/Quest-Instance) for more information on how to use edit mode, although it is pretty self-explanatory.
    - Save to the relevant Development Json File.
-     - `/bq_admin default save NormalQuestsDev` for Normal Mode
-     - `/bq_admin default save ExpertQuestsDev` for Expert Mode 
+     - `/bq_admin default save` for Normal Mode
+     - `/bq_admin default save ExpertQuests` for Expert Mode, or just `/bq_admin default save` if your packmode is expert in that instance
    
    ii. ***Editing the Quest Book Json Files:***
    - This is not recommended, unless you are experienced.
-   - Only edit the [Development Json Files](#22-development-json-files).
    - After you are done, load the json file into your instance, to let BQu format it, to validate it, to add colours and/or formatting, and to check over your changes.
 
-3. **Commit It, and PR it. For more information, see steps 4 and 5 in [1.2: Setting It Up](#12-setting-it-up).**
-   - Once the changes are committed to `main`, GitHub Actions will automatically update the main QB `.json` files, and the English QB lang file!
+4. **Commit It, and PR it. For more information, see steps 4 and 5 in [1.2: Setting It Up](#12-setting-it-up).**
+   - Make sure to update both json files. These are:
+     - `/overrides/config/betterquesting/DefaultQuests.json` and `/overrides/config-overrides/normal/betterquesting/DefaultQuests.json` for Normal Mode
+     - `/overrides/config/betterquesting/saved_quests/ExpertQuests.json` and `/overrides/config-overrides/expert/betterquesting/DefaultQuests.json` for Expert Mode
+   - The lang file and the built json file will automatically be created per build.
 
 ### 2.4: Guidelines
 - **Follow all guidelines in [1.3: Guidelines](#13-guidelines).**
-- **ONLY EDIT THE DEVELOPMENT JSON FILES!!!**
-  - The other json files contain translation keys.
-  - Do not edit those json files, or the english lang! These are automatically updated whenever the development json files are changed in `main`.
-  - You do not need to test it! If it fails to work, then it is a problem with the workflow, not your contribution.
 
 ## Section 3: Script and Config Contributing
 ### 3.1: Introduction
@@ -121,7 +114,7 @@ Follow all of these [Guidelines](#13-guidelines).
 ### 4.1: Introduction
 Translations are an important part of Nomi-CEu. They allow us to reach to people and places that it would otherwise not. This is an especially important contribution, as we cannot do this ourselves.
 
-We encourage you to add new translations, or improve existing ones. Simply make a PR! 
+We encourage you to add new translations, or improve existing ones. Simply make a PR! You can grab the latest translations in `lang` builds, on our [Nightly Page](https://nightly.link/Nomi-CEu/Nomi-CEu/workflows/testbuildpack/main).
 
 As usual, read through the steps in [1.2: Setting It Up](#12-setting-it-up), and the guidelines in [1.3: Guidelines](#13-guidelines).
 
@@ -131,11 +124,12 @@ A way to update language files, and inform translators what parts of which ones 
 - These are in `/resources/contenttweaker/lang`, and are for our custom items and blocks.
 
 ### 4.3: Quest Book Translations
-- Both Normal and Expert QB translations are located in one lang file: `/resources/questbook/lang`.
+- Both Normal and Expert QB translations are located in one lang file: `/resources/questbook/lang`. This is available in `lang` builds, on our [Nightly Page](https://nightly.link/Nomi-CEu/Nomi-CEu/workflows/testbuildpack/main).
 - Each localization entry for each line or quest has a comment above, saying the quest/line id, and the mode it is related to.
 - The localization entries for normal and expert are seperated by a comment.
 - `line` notes above localization keys are for chapters.
 - `db` notes above localization keys are for quests.
+- You can add this into the repo, similar to the `zh_cn.lang` file. The `en_us.lang` file is not present as it is auto-generated at build time.
 
 ### 4.4: Misc Translations
 All mods that Nomi-CEu uses can have language files changed or added. Usually, their lang paths are in `/resources/<modid>/lang`. It is recommended to ask a maintainer, on Discord or GitHub, for information on how to do this, as this can be quite difficult.
