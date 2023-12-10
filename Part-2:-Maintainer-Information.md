@@ -11,8 +11,8 @@ Most workflows require:
 
 The Test Fork PR Workflow requires:
 - **An environment, called `fork-pr-build-pack`, which contains:**
-  - Secret: CFCORE_API_TOKEN (a [CurseForge API Key](https://support.curseforge.com/en/support/solutions/articles/9000208346-about-the-curseforge-api-and-how-to-apply-for-a-key))
   - Permissions Set (needs admin approval to run)
+- **Workflows running on PRs from *ALL OUTSIDE COLLABORATORS* need approval** 
 
 #### Activating the workflow on another branch
 If you want the workflow to run on a branch, which isn't `main`, change the top option (`Use workflow from...`).
