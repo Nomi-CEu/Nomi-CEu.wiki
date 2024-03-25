@@ -375,19 +375,13 @@ Below is an example of a valid commit body, and its output.
     - NOMI
 [DETAILS]
 details = [
-"Five Teddies",
-"Two Bears",
-"""
-  [DETAILS]
-  details = [
-  \"BEARS WILL INVADE NOMI!\",
-  \"\"\"
-    [DETAILS]
-    details = [ \\"BEARS WILL INVADE NOMI!\\" ]
-    [DETAILS]
-  \"\"\" ]
-  [DETAILS]
-"""
+  "Five Teddies",
+  [
+    "BEARS WILL INVADE NOMI!",
+    ["BEARS WILL INVADE NOMI!"],
+    "Will They?",
+  ],
+  "Two Bears",
 ]
 [DETAILS]
 BEARS WILL INVADE NOMI!
@@ -399,18 +393,18 @@ BEARS WILL INVADE NOMI!
 ### Hard Mode:
 * Bears.
     * Five Teddies
-    * Two Bears
         * BEARS WILL INVADE NOMI!
             * BEARS WILL INVADE NOMI!
+        * Will They?
+    * Two Bears
 ```
 
 As seen, there can also be text before and after this. It is recommended to have a 'human readable version' above.
 
 Here are some notes:
-- `[DETAILS]` which are before the ending key must be indented.
+- `[DETAILS]` which is before the ending key must be indented.
 - The `[DETAILS]` surrounding the data must be without indents.
-- To add multiple layers, you simply have a multiline message, containing `[DETAILS]`, and details data stored in TOML.
-- For every layer, an extra backslash is needed before the double quotes.
+- To add multiple layers, you simply have nested arrays.
 - You cannot include the Skip Key anywhere, else this commit will not be parsed!
 - A No Category key in this commit will not do anything.
 - The commit, and its subcommits, are placed in the changelog in accordance with commit keys in the commit body. If none are set, there are placed according to the defaults.
