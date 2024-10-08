@@ -66,7 +66,9 @@ Nightly Releases are always at a newer state, or the same state, as the latest S
 ### 3.4: Using SpongeForge
 
 ### 3.5: Changing the Mode
-If you would like to play on Expert Mode, follow the below steps:
+There is a secondary mode to this game, called Expert Mode. See [the Readme](https://github.com/Nomi-CEu/Nomi-CEu#expert-mode) for more details.
+
+If you would like to change to this mode, follow the below steps:
 1. Download the Pack Mode Switcher Script **(CurseForge Download ONLY)**
     - [Windows Download](https://raw.githubusercontent.com/Nomi-CEu/Nomi-CEu/refs/heads/main/pack-mode-switcher.bat)
     - [Mac/Linux Download](https://raw.githubusercontent.com/Nomi-CEu/Nomi-CEu/refs/heads/main/pack-mode-switcher.sh)
