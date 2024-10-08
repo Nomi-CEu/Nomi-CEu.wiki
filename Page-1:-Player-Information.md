@@ -169,9 +169,9 @@ If you would like to change to this mode, follow the below steps:
 1. Run the `launch.bat` script (Windows) or the `launch.sh` script (Mac/Linux) to launch the server. These two scripts are called the **launchscripts**. (You may have to run `chmod +x launch.sh` on Mac/Linux first)
 2. The first time you do this, the server will crash. To fix this, open the `eula.txt` file, and change the value from false to true.
 
-Note: If you receive an error saying you have the wrong java version installed, make sure your terminal is currently using Java 8 as the default, or customise the launchscript to use the java executable directly. [SDKMAN!](https://sdkman.io/) is recommended for the first option, which runs on Mac, Linux, and Windows through [WSL](https://learn.microsoft.com/en-us/windows/wsl/install).
+Note: If you receive an error saying you have the wrong java version installed, make sure your terminal is currently using Java 8 as the default, or customise the launchscript to use the java executable directly. [SDKMAN!](https://sdkman.io/) is recommended for the first option, which runs on Mac, Linux, and Windows through [WSL](https://learn.microsoft.com/en-us/windows/wsl/install), and allows you to change your default java easily, on the fly.
 
-### 3.7: Server Options
+### 3.6: Server Options
 - You can set your server RAM by changing the options in the launchscript. These are lines ***16 and 17*** for both launchscripts.
 - You can enable the MC Server GUI by removing `nogui` in the launchscript. This is done in line ***20*** for both launchscripts.
 - There are many options of which you can change in your `server.properties` file, such as changing the description (change the `motd` value).
