@@ -1,5 +1,5 @@
-## Section 1: Release Types
-### 1.1: Choosing a Release Type
+## Section 1: Choosing Releases
+### 1.1: Release Types
 There are three main release types offered by Nomi-CEu:
 - Stable Releases
 - Alpha/Beta Releases
