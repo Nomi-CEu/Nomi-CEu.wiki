@@ -90,7 +90,7 @@ There are Island Cakes available, which sends each team to a different void isla
    - Place two island cakes. These cannot be crafted, simply grab them from JEI, or the creative mode menu.
    - Turn one into a personal island cake, by right clicking it with a diamond.
    
-**How They Work + Options**.   
+**How They Work + Options**   
 Island Cakes and Personal Island Cakes do not get eaten. If you wish to make them be eaten, and be slowly consumed similar to Overworld, Void, Nether and End Cakes, change line ***332***, in `/config/DimensionalEdibles.cfg`, from `B:consumesFuel=false` to `B:consumesFuel=true`. To refill them, Pulsating Dust is used.
 
 Island Cakes send each FTB Team to a unique island. A player simply right-clicks the cake and will be sent to their team's island. If no such island exists, an island will first be created.
