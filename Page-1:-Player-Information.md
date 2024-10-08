@@ -41,8 +41,10 @@ Nightly Releases are always at a newer state, or the same state, as the latest S
 
 ### 2.1: Installation Setup
 
+#### Installing Prism Launcher
 Start by installing [Prism Launcher](https://prismlauncher.org/) in their official site. It is the recommended launcher for Nomi-CEu. You can also use other launchers, such as [MultiMC](https://multimc.org/) and [ATLauncher](https://atlauncher.com/).
 
+#### Installing Java 8
 Nomi-CEu also requires Java 8 to be installed. There are several options for this, listed below.
 
 **Make sure you select Java 8 from the options above, install one for your operating system and architecture, and install a 64 bit one!**
@@ -83,20 +85,22 @@ Cleanroom offers multple benefits over a regular install, including faster game 
 
 Note: if you are playing on a server, you can mix and match. For example, your client can run on Cleanroom, and your server can run normally, or vice versa.
 
-To install Nomi-CEu with Cleanroom:
+#### Installing Java 21
+To install Nomi-CEu with Cleanroom, you must first install Java 21. For this, [Adoptium Temerin](https://adoptium.net/en-GB/temurin/archive/) is Recommended, or use [Azul Zulu](https://www.azul.com/downloads/?version=java-21-lts&package=jdk#zulu) for Arm Macs.
+
+#### Installation Procedure
 1. Install Nomi-CEu, Nightly or Stable/Alpha/Beta
 2. Run your Nomi-CEu instance _once_
-3. Install Java 21 ([Temerin](https://adoptium.net/en-GB/temurin/archive/) Recommended, or [Azul Zulu](https://www.azul.com/downloads/?version=java-21-lts&package=jdk#zulu) for Arm Macs)
-4. Download [CleanroomMMC](https://github.com/CleanroomMC/Cleanroom/releases) instance .zip
-5. In Prism, `Add Instance ➜ Import ➜ Cleanroom_MMC.zip`.
-6. Edit the instance ➜ `Settings` ➜ `Java Installation` ➜ set to your Java 21 path (/bin/javaw.exe).
-7. Allocate 4000-6000 MB for both memory settings.
-8. Set `Java Arguments` to `-XX:+UseZGC -XX:+ZGenerational`
-9. Launch CleanroomMMC instance _once_.
-10. Transfer the `minecraft/` folder from _Nomi-CEu_ to `.minecraft/` in _CleanroomMMC_. Consider using [Link Shell Extension](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html) for a "Junction".
-11. Disable the mods `mixinbooter` & `configanytime`
-12. Add the latest release of (Fugue)[https://github.com/CleanroomMC/Fugue/releases]
-13. Add the newest version of (Scalar)[https://github.com/CleanroomMC/Scalar/releases]
+3. Download [CleanroomMMC](https://github.com/CleanroomMC/Cleanroom/releases) instance .zip
+4. In Prism, `Add Instance ➜ Import ➜ Cleanroom_MMC.zip`.
+5. Edit the instance ➜ `Settings` ➜ `Java Installation` ➜ set to your Java 21 path (/bin/javaw.exe).
+6. Allocate 4000-6000 MB for both memory settings.
+7. Set `Java Arguments` to `-XX:+UseZGC -XX:+ZGenerational`
+8. Launch CleanroomMMC instance _once_.
+9. Transfer the `minecraft/` folder from _Nomi-CEu_ to `.minecraft/` in _CleanroomMMC_. Consider using [Link Shell Extension](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html) for a "Junction".
+10. Disable the mods `mixinbooter` & `configanytime`
+11. Add the latest release of (Fugue)[https://github.com/CleanroomMC/Fugue/releases]
+12. Add the newest version of (Scalar)[https://github.com/CleanroomMC/Scalar/releases]
 
 ### 2.5: Changing the Mode
 There is a secondary mode to this game, called Expert Mode. See [the Readme](https://github.com/Nomi-CEu/Nomi-CEu#expert-mode) for more details.
