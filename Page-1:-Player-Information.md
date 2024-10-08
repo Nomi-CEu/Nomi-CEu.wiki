@@ -122,13 +122,45 @@ If you would like to change to this mode, follow the below steps:
 #### Manual installation instructions are available [here](https://github.com/Nomi-CEu/Nomi-CEu/blob/main/overrides/README.md).
 
 ### 2.6: Customisation
+#### Addon Mods
 Nomi-CEu offers integration for some 'Addon Mods', which you can just add to your instance, and their recipes will be adjusted.
 
 See [the Readme](https://github.com/Nomi-CEu/Nomi-CEu#addon-mods) for more details.
 
-You might also want to set `B:onDemandAnimatedTextures` to false in `config/loliasm.cfg`. This will fix issues you may have with animated textures, but this could cause lag issues on AMD GPUs with outdated drivers.
+An addon mod not included in that list is the [Essential Mod](https://essential.gg/en). Although it is not officially supported by Nomi-CEu, you should be able to simply add it into your instance, allowing for an easy way to play with a couple friends.
 
-**Talk about Essential, and add some recommended resource packs!**
+#### Config Changes
+You might want to set `B:onDemandAnimatedTextures` to false in `config/loliasm.cfg`. This will fix issues you may have with animated textures, but this could cause lag issues on AMD GPUs with outdated drivers.
+
+#### Resource Packs
+There are many resource packs available, which cover some mods that are in Nomi-CEu, or cover custom textures in Nomi-CEu itself. Recommended resource packs include:
+**Faithful Resource Packs**
+- [Faithful32-GTCEu](https://github.com/marisathewitch/Faithful32-GTCEu)
+- [Faithful32 1.12 Modded](https://github.com/F32Organization/Faithful32-1.12.2) (Non-GTCEu Textures, Apply the GTCEu version above this)
+- [Faithful Vanilla](https://faithfulpack.net/) (For Vanilla Textures)
+
+**Clarity Resource Packs**
+- [Circuit Retexture CEu]([UserNM_GregCEu_Circuit_x32.zip](https://github.com/user-attachments/files/17300134/UserNM_GregCEu_Circuit_x32.zip)) (Retextures circuits, so its easy to tell what tier it is)
+- [Visible Ores v16](https://github.com/marisathewitch/Visible-Ores-GTCEu-1.12.2/blob/main/Visible_Ores_16x16.zip) (Easy to spot ores, 16x16 version)
+- [Visible Ores v32](https://github.com/marisathewitch/Visible-Ores-GTCEu-1.12.2/blob/main/Visible_Ores_32x32.zip) (Easy to spot ores, 32x32 version)
+
+**Other GregTech Resource Packs**
+- [Zederrian Technology](https://www.curseforge.com/minecraft/texture-packs/zederrian-technology-for-gtceu)
+- [GregTech Refreshed](https://github.com/ULSTICK/GregTechRefreshed/tree/1.12-v0.7)
+
+#### World Customisations
+Popular world customisations include:
+- Turning off Daylight Cycle (`/gamerule doDaylightCycle false`)
+- Turning off Weather Cycle (`/gamerule doWeatherCycle false`)
+- Changing Max FTB Homes
+    - `/ranks set_permission player ftbutilities.homes.max <NEW_HOME_AMOUNT>` for players
+    - `/ranks set_permission admin ftbutilities.homes.max <NEW_HOME_AMOUNT>` for admins
+- Changing Max FTB Claimed Chunks
+    - `/ranks set_permission player ftbutilities.claims.max_chunks <NEW_CHUNK_AMOUNT>` for players
+    - `/ranks set_permission admin ftbutilities.claims.max_chunks <NEW_CHUNK_AMOUNT>` for admins
+- Changing Max FTB Chunkloaded Chunks
+    - `/ranks set_permission player ftbutilities.chunkloader.max_chunks<NEW_CHUNK_AMOUNT>` for players
+    - `/ranks set_permission admin ftbutilities.chunkloader.max_chunks <NEW_CHUNK_AMOUNT>` for admins
 
 ### 2.7: Updating
 To update to a newer version, make a new instance of Nomi-CEu of the version you are updating.
