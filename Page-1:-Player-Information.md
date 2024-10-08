@@ -81,6 +81,8 @@ If you want to install the nightly version of the pack for testing purposes, its
 
 Cleanroom offers multple benefits over a regular install, including faster game loading, increase in fps, and reduced memory usage. Note however, that this is in beta, and more issues will occur!
 
+Note: if you are playing on a server, you can mix and match. For example, your client can run on Cleanroom, and your server can run normally, or vice versa.
+
 To install Nomi-CEu with Cleanroom:
 1. Install Nomi-CEu, Nightly or Stable/Alpha/Beta
 2. Run your Nomi-CEu instance _once_
