@@ -37,31 +37,35 @@ Below is an example of an update progression. Arrows point towards a newer versi
 
 Nightly Releases are always at a newer state, or the same state, as the latest Stable or Alpha/Beta Release.
 
-## Section 2: Installing
+## Section 2: Client Installation and Updating
 ### 2.1: Installation Setup
 
 ### 2.2: Stable or Alpha/Beta Installation
 
 ### 2.3: Nightly Installation
 
-### 2.4: 
+### 2.4: Cleanroom Installation
 
-### 2.5: Cleanroom Installation
+### 2.5: Changing the Mode
 
-## Section 3: Updating
+### 2.6: Updating
 
-## Section 4: Server Installation Information
-### 4.1: Installation Setup
+## Section 3: Server Installation and Updating
+### 3.1: Installation Setup
 
 **Note:** If you wish to play on your server outside of your network, you will need to setup port-forwarding. That is out of the scope of this file, and you should be aware of the risks that are created when you do this. 
 
-### 4.2: Downloading the Server
+### 3.2: Downloading the Server
 **MORE DETAILS!**
 
 1. Download the latest server zip file from your [Chosen Release Type](#11-choosing-a-release-type)
 2. Extract it
 
-### 4.3: Changing the Mode
+### 3.3: Cleanroom Installation
+
+### 3.4: Using SpongeForge
+
+### 3.5: Changing the Mode
 If you would like to play on Expert Mode, follow the below steps:
 1. Download the Pack Mode Switcher Script **(CurseForge Download ONLY)**
     - [Windows Download](https://raw.githubusercontent.com/Nomi-CEu/Nomi-CEu/refs/heads/main/pack-mode-switcher.bat)
@@ -72,24 +76,18 @@ If you would like to play on Expert Mode, follow the below steps:
     - Mac/Linux: `chmod +x pack-mode-switcher.sh; sh pack-mode-switcher.sh` (Terminal)
 3. Follow On Screen Prompts to Change to Desired Mode
 
-Note: Please ensure the server is not running whilst doing this! If it is running, restart the server after running the switcher script!
-
-### 4.4: Cleanroom Installation
-
-### 4.5: Using SpongeForge
-
-### 4.6: Launching The Server
+### 3.6: Launching The Server
 1. Run the `launch.bat` script (Windows) or the `launch.sh` script (Apple/GNU/Linux) to launch the server. These two scripts are called the **launchscripts**.
 2. The first time you do this, the server will crash. To fix this, open the `eula.txt` file, and change the value from false to true.
 
-### 4.7: Server Options
+### 3.7: Server Options
 - You can set your server RAM by changing the options in the launchscript. These are lines ***16 and 17*** for both launchscripts.
 - You can enable the MC Server GUI by removing `nogui` in the launchscript. This is done in line ***20*** for both launchscripts.
 - There are many options of which you can change in your `server.properties` file, such as changing the description (change the `motd` value).
 - You can change the server icon by replacing the `server-icon.png` file. Note that the icon must be ***64 by 64***.
 
-## Section 5: Server Admin Information
-### 5.1: Island Cakes
+## Section 4: Server Admin Information
+### 4.1: Island Cakes
 There are Island Cakes available, which sends each team to a different void island. To set this up:
 - Setup a way for players to go to their islands. The recommend way to do this is:
    - Setup a kind of hub, where players can teleport to their islands. You can do this in the void, in admin-claimed chunks.
