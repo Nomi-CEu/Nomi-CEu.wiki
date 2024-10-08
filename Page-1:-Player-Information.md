@@ -1,12 +1,48 @@
 ## Section 1: Installation
 ### 1.1: Choosing a Release Type
+There are three main release types offered by Nomi-CEu:
+- Stable Releases
+- Alpha/Beta Releases
+- Nightly Releases
+
+If you want a stable and bug-free experience, opt for the latest stable release. Alpha/Beta releases are a little more cutting edge, whilst nightly releases can be very unstable, but ensures you get the latest features and bug fixes as soon as they are approved.
+
+Latest Stable or Alpha/Beta Releases can be found on our [GitHub Downloads](https://github.com/Nomi-CEu/Nomi-CEu/releases) and [CurseForge Downloads](https://www.curseforge.com/minecraft/modpacks/nomi-ceu/files/all?page=1&pageSize=20). The top result is the newest release. You may have to scroll down to find the latest stable release.
+
+The latest Nightly Release is found on our [Nightly Page](https://nightly.link/Nomi-CEu/Nomi-CEu/workflows/testbuildpack/main).
+
+### 1.2: Which One is Newer?
+Stable and Alpha/Beta Releases are labelled as follows:
+
+#### Stable Releases
+`<major>.<minor>.<patch>`
+Major versions are only changed when an extremely big release occurs. This is pretty much never changed. This is a number.
+
+Minor versions are changed every big release. This is a number.
+
+Patches are fixes between each big release. This is a number.
+
+#### Alpha/Beta Releases
+`<incoming-release>-<status>-<pre-num> <emergency-fix>`
+
+The incoming release is the next stable release, that this alpha/beta puts out to test.
+
+The status is either alpha or beta, dependent on how stable the release is.
+
+The pre-num is a number that increases with each alpha/beta for a certain release. This is a number, starting from 1.
+
+#### Sequence
+Below is an example of an update progression. Arrows point towards a newer version.
+`1.6 -> 1.6.1-alpha-1 -> 1.6.1-beta-2 -> 1.6.1-beta-3 -> 1.6.1-beta-4 -> 1.6.1 -> 1.7-beta-1 -> 1.7-alpha-2 -> 1.7`
+
+Nightly Releases are always at a newer state, or the same state, as the latest Stable or Alpha/Beta Release.
 
 ## Section 2: Updating
 
 ## Section 3: Server Information
 ### 3.1: Server Setup Information
 #### Downloading the Server
-1. Download the latest server zip file from your [chosen release type](#11-choosing-a-release-type)
+1. Download the latest server zip file from your [Chosen Release Type](#11-choosing-a-release-type)
 2. Extract it
 
 #### Changing the Mode (Optional)
