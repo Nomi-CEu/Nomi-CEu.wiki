@@ -1,4 +1,4 @@
-## Section 1: Choosing Releases
+## Section 1: Choosing a Version
 ### 1.1: Release Types
 There are three main release types offered by Nomi-CEu:
 - Stable Releases
@@ -84,7 +84,7 @@ Cleanroom offers multple benefits over a regular install, including faster game 
 To install Nomi-CEu with Cleanroom:
 1. Install Nomi-CEu, Nightly or Stable/Alpha/Beta
 2. Run your Nomi-CEu instance _once_
-3. Install [Java 21](https://adoptium.net/en-GB/temurin/releases/?os=any&arch=x64&package=jre)
+3. Install Java 21 ([Temerin](https://adoptium.net/en-GB/temurin/archive/) Recommended, or [Azul Zulu](https://www.azul.com/downloads/?version=java-21-lts&package=jdk#zulu) for Arm Macs)
 4. Download [CleanroomMMC](https://github.com/CleanroomMC/Cleanroom/releases) instance .zip
 5. In Prism, `Add Instance ➜ Import ➜ Cleanroom_MMC.zip`.
 6. Edit the instance ➜ `Settings` ➜ `Java Installation` ➜ set to your Java 21 path (/bin/javaw.exe).
@@ -133,13 +133,12 @@ File | Description
 To automate this process, feel free to use one of the migration scripts provided by this project: [NomiUpdater](https://github.com/Nomi-CEu/NomiUpdater). Whilst this is an official script, it is not well polished, and any issues should go to the migrator project's [issues page](https://github.com/Nomi-CEu/NomiUpdater/issues).
 
 ## Section 3: Server Installation and Updating
-### 3.1: Installation Setup
+### 3.1: Installation
 
 **Note:** If you wish to play on your server outside of your network, you will need to setup port-forwarding. That is out of the scope of this file, and you should be aware of the risks that are created when you do this. 
 
-### 3.2: Downloading the Server
-**MORE DETAILS!**
-
+To install a Nomi-CEu server, follow the below steps:
+1. Ensure Java 8 is installed. See 
 1. Download the latest server zip file from your [Chosen Release Type](#11-choosing-a-release-type)
 2. Extract it
 
