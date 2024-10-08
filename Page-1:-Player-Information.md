@@ -1,11 +1,24 @@
 ### 1.4: Server Setup Information
 #### Downloading the Server
-- Download the latest server zip file from [GitHub](https://github.com/Nomi-CEu/nomi-ceu/releases) or [CurseForge](https://www.curseforge.com/minecraft/modpacks/nomi-ceu/files).
-- Extract it.
+1. Download the latest server zip file from [GitHub](https://github.com/Nomi-CEu/nomi-ceu/releases) or [CurseForge](https://www.curseforge.com/minecraft/modpacks/nomi-ceu/files).
+2. Extract it.
+
+#### Changing the Mode (Optional)
+If you would like to play on Expert Mode, follow the below steps:
+1. Download the Pack Mode Switcher Script **(CurseForge Download ONLY)**
+  - [Windows Download](https://raw.githubusercontent.com/Nomi-CEu/Nomi-CEu/refs/heads/main/pack-mode-switcher.bat)
+  - [Mac/Linux Download](https://raw.githubusercontent.com/Nomi-CEu/Nomi-CEu/refs/heads/main/pack-mode-switcher.sh)
+  - Save it to the Server Folder (the one containing `config` and `config-overrides`)
+2. Run the Script
+  - Windows: `./pack-mode-switcher.bat` (Terminal)
+  - Mac/Linux: `chmod +x pack-mode-switcher.sh; sh pack-mode-switcher.sh` (Terminal)
+3. Follow On Screen Prompts to Change to Desired Mode
+
+Note: Please ensure the server is not running whilst doing this! If it is running, restart the server after running the switcher script!
 
 #### Launching The Server
-- Run the `launch.bat` script (Windows) or the `launch.sh` script (Apple/GNU/Linux) to launch the server. These two scripts are called the **launchscripts**.
-- The first time you do this, the server will crash. To fix this, open the `eula.txt` file, and change the value from false to true.
+1. Run the `launch.bat` script (Windows) or the `launch.sh` script (Apple/GNU/Linux) to launch the server. These two scripts are called the **launchscripts**.
+2. The first time you do this, the server will crash. To fix this, open the `eula.txt` file, and change the value from false to true.
 
 #### Server Options
 - You can set your server RAM by changing the options in the launchscript. These are lines ***16 and 17*** for both launchscripts.
