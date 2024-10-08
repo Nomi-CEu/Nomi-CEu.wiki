@@ -144,15 +144,15 @@ To automate this process, feel free to use one of the migration scripts provided
 **Note:** If you wish to play on your server outside of your network, you will need to setup port-forwarding. That is out of the scope of this file, and you should be aware of the risks that are created when you do this. 
 
 To install a Nomi-CEu server, follow the below steps:
-1. Ensure Java 8 is installed. See 
-1. Download the latest server zip file from your [Chosen Release Type](#11-choosing-a-release-type)
+1. Ensure Java 8 is installed. See [#installing-java-8] for more details!
+1. Download the latest server zip file from your [Chosen Version](#section-1-choosing-a-version)
 2. Extract it
 
-### 3.3: Cleanroom Installation
+### 3.2: Cleanroom Installation
 
-### 3.4: Using SpongeForge
+### 3.3: Using SpongeForge
 
-### 3.5: Changing the Mode
+### 3.4: Changing the Mode
 There is a secondary mode to this game, called Expert Mode. See [the Readme](https://github.com/Nomi-CEu/Nomi-CEu#expert-mode) for more details.
 
 If you would like to change to this mode, follow the below steps:
@@ -165,9 +165,11 @@ If you would like to change to this mode, follow the below steps:
     - Mac/Linux: `chmod +x pack-mode-switcher.sh; sh pack-mode-switcher.sh` (Terminal)
 3. Follow On Screen Prompts to Change to Desired Mode
 
-### 3.6: Launching The Server
-1. Run the `launch.bat` script (Windows) or the `launch.sh` script (Apple/GNU/Linux) to launch the server. These two scripts are called the **launchscripts**.
+### 3.5: Launching The Server
+1. Run the `launch.bat` script (Windows) or the `launch.sh` script (Mac/Linux) to launch the server. These two scripts are called the **launchscripts**. (You may have to run `chmod +x launch.sh` on Mac/Linux first)
 2. The first time you do this, the server will crash. To fix this, open the `eula.txt` file, and change the value from false to true.
+
+Note: If you receive an error saying you have the wrong java version installed, make sure your terminal is currently using Java 8 as the default, or customise the launchscript to use the java executable directly. [SDKMAN!](https://sdkman.io/) is recommended for the first option, which runs on Mac, Linux, and Windows through [WSL](https://learn.microsoft.com/en-us/windows/wsl/install).
 
 ### 3.7: Server Options
 - You can set your server RAM by changing the options in the launchscript. These are lines ***16 and 17*** for both launchscripts.
