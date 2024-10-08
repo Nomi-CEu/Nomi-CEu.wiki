@@ -1,5 +1,5 @@
-## Section 6: Workflows Documentation
-### 6.1: General Information
+## Section 1: Workflows Documentation
+### 1.1: General Information
 #### Prerequisites:
 Most workflows require:
 - **Relevant Secrets Set (These are Environment Variables if running locally)**
@@ -28,7 +28,7 @@ To re-run it, click the `Re-run Jobs` button. There are two options:
 
 Re running jobs uses the same workflow file, even if the file was changed, and uses the same original inputs.
 
-### 6.2: Create Changelog
+### 1.2: Create Changelog
 The workflow allows for fast, detailed and consistent changelogs every update.
 
 This workflow does not run automatically.
@@ -60,7 +60,7 @@ When run, the options are (excluding the [branch selection](#activating-the-work
 </tr>
 <tr>
 <td align="center">Branch</td>
-<td>Branch to push Changelog to. They will be pushed to the Root Directory. Intended for use with the <a rel="noopener" target="_blank" href="#64-deploy-to-github-releases-and-curseforge">Deploy to GitHub Releases and CurseForge</a> workflow.</td>
+<td>Branch to push Changelog to. They will be pushed to the Root Directory. Intended for use with the <a rel="noopener" target="_blank" href="#14-deploy-to-github-releases-and-curseforge">Deploy to GitHub Releases and CurseForge</a> workflow.</td>
 <td align="center">Yes. If not set, changelogs will just be uploaded as an artifact.</td>
 </tr>
 </table>
@@ -515,7 +515,7 @@ If the sub category or the default sub category is `N/A`, then the category has 
 </tr>
 </table>
 
-### 6.3: Create Release Commit
+### 1.3: Create Release Commit
 This workflow allows for streamlined, worry free and consistent release commits. These commits split up the commit logs nicely, and change relevant parts, such as window titles (in Random Patches Config) and Issue Templates to the new version.
 
 This workflow does not run automatically.
@@ -583,7 +583,7 @@ Emergency fixes occur when a alpha/beta needs to be removed, due to an extremely
 For example:   
 `1.6 -> 1.6.1-alpha-1 -> 1.6.1-beta-2 -> 1.6.1-beta-3 -> 1.6.1-beta-4 -> 1.6.1 -> 1.6.1a -> 1.7-beta-1 -> ...`
 
-### 6.4: Deploy to GitHub Releases and CurseForge
+### 1.4: Deploy to GitHub Releases and CurseForge
 This workflow allows for a streamlined, fast and reliable way to deploy a release to both GitHub Releases and CurseForge.
 
 This workflow does not run automatically.
@@ -639,10 +639,10 @@ When run, the options are (excluding the [branch selection](#activating-the-work
 - The workflow generates a changelog, based on the tag and the compare tag, if the Changelog/Changelog CF URLs and the Changelog Branch inputs are not filled in.
 - The Changelog Branch input is usually more convenient than the branch input, but the URL inputs are useful when testing in a fork, or the branch input is not working.
 - The Changelog / Changelog CF URLs have a higher priority than the Changelog branch, if both inputs are filled in.
-- The Changelog Branch input is intended for use with the [create changelog](#62-create-changelog) workflow's branch input.
-- For more information about changelogs, see the [create changelog documentation](#62-create-changelog).
+- The Changelog Branch input is intended for use with the [create changelog](#12-create-changelog) workflow's branch input.
+- For more information about changelogs, see the [create changelog documentation](#12-create-changelog).
 
-### 6.5: Build Pack
+### 1.5: Build Pack
 This workflow builds the pack, without having to worry about setting environment variables. Useful to make a `Cutting Edge Build`. Usually just used as a step in other workflows.
 
 This workflow does not run automatically.
@@ -707,14 +707,14 @@ When building a cutting edge build, the changelog title will not contain the def
 <td align="center"></td>
 </tr>
 
-### 6.6: Create Release Commit & Changelog
-This workflow combines the [create release commit workflow](#63-create-release-commit) and the [create changelog workflow](#62-create-changelog). 
+### 1.6: Create Release Commit & Changelog
+This workflow combines the [create release commit workflow](#13-create-release-commit) and the [create changelog workflow](#12-create-changelog). 
 
 Because the create changelog workflow is usually called after the release commit workflow, in order to have a tag to base it off, this workflow combines the two.
 
 For more information on how to use each one, especially the create changelog workflow, go to their pages below.
-- [6.2. Create Changelog](#62-create-changelog)
-- [6.3. Create Release Commit](#63-create-release-commit)
+- [1.2. Create Changelog](#12-create-changelog)
+- [1.3. Create Release Commit](#13-create-release-commit)
 
 The workflow calls the create release commit workflow first, then calls the create changelog workflow.
 
@@ -751,19 +751,19 @@ When run, the options are (excluding the [branch selection](#activating-the-work
 
 <tr>
 <td align="center">Branch</td>
-<td>Branch to push Changelog to. They will be pushed to the Root Directory. Intended for use with the <a rel="noopener" target="_blank" href="#64-deploy-to-github-releases-and-curseforge">Deploy to GitHub Releases and CurseForge</a> workflow.</td>
+<td>Branch to push Changelog to. They will be pushed to the Root Directory. Intended for use with the <a rel="noopener" target="_blank" href="#14-deploy-to-github-releases-and-curseforge">Deploy to GitHub Releases and CurseForge</a> workflow.</td>
 <td align="center">Yes. If not set, changelogs will just be uploaded as an artifact.</td>
 </tr>
 </table>
 
-### 6.7: Release Commit & Deploy
-This workflow simply combines the [release commit workflow](#63-create-release-commit) and the [deploy to GitHub Releases & CurseForge workflow](#64-deploy-to-github-releases-and-curseforge), although as it does not provide any method of inputting non-generated changelogs, it could also be said to include the [create changelog workflow].
+### 1.7: Release Commit & Deploy
+This workflow simply combines the [release commit workflow](#13-create-release-commit) and the [deploy to GitHub Releases & CurseForge workflow](#14-deploy-to-github-releases-and-curseforge), although as it does not provide any method of inputting non-generated changelogs, it could also be said to include the [create changelog workflow].
 
 This workflow is meant for releases where the changelog does not need to be edited, and provides a quick and straightforward way to make a release.
 
 For more information on how to use each one, go to their pages below.
-- [6.3. Create Release Commit](#63-create-release-commit)
-- [6.4. Deploy to GitHub Releases & CurseForge](#64-deploy-to-github-releases-and-curseforge)
+- [1.3. Create Release Commit](#13-create-release-commit)
+- [1.4. Deploy to GitHub Releases & CurseForge](#14-deploy-to-github-releases-and-curseforge)
 
 The workflow calls the create release commit workflow first, then calls the deploy workflow.
 
@@ -795,7 +795,7 @@ When run, the options are (excluding the [branch selection](#activating-the-work
 </tr>
 </table>
 
-### 6.8: Update Quest Book Jsons and Lang
+### 1.8: Update Quest Book Jsons and Lang
 This workflow updates the QB Jsons, and the english lang, every time a commit is pushed to main, which changes one, or both, of the [Development Json Files](#22-development-json-files).
 
 This is done automatically, although you can also run it manually, if something is out of date, for some reason. Calling the workflow has no additional inputs. (Apart from the [branch selection](#activating-the-workflow-on-another-branch), present in all workflows.)
@@ -808,24 +808,24 @@ This workflow is disabled, both when running automatically, and manually, on for
 
 If you want the QB Transform Workflow to run on your fork, remove or comment out `if: "${{ github.repository_owner == 'Nomi-CEu' }}"` in `/.github/workflows/updateqb.yml` (in your fork)
 
-### 6.9: Un-Callable Workflows
+### 1.9: Un-Callable Workflows
 Workflows that have their name prefixed with `[NOT CALLABLE]` are not callable. They are used as steps for other workflows.
 
-### 6.10: Typical Usage
+### 1.10: Typical Usage
 **Releases:**  
 Releases will usually have changes applied to the changelog, such as adding a [release picture](https://github.com/Nomi-CEu/Branding/tree/main/Nomi%20CEu/Releases), or adding notes / more information.
 
 Because of this, this is usually a four step process.
-1. Calling the [create release commit & changelog workflow](#66-create-release-commit--changelog), with the appropriate tag, release type, compare tag, and branch (as usually you want to compare to the last release, and beta/alpha releases also use tags).
+1. Calling the [create release commit & changelog workflow](#16-create-release-commit--changelog), with the appropriate tag, release type, compare tag, and branch (as usually you want to compare to the last release, and beta/alpha releases also use tags).
 2. Editing `CHANGELOG.md` and `CHANGELOG_CF.md` in the produced branch, and committing the changelog changes to that branch.
-3. Calling the [deploy to GitHub Releases and CurseForge workflow](#64-deploy-to-github-releases-and-curseforge) with the generated tag, the appropriate release type, and the changelog branch input set to the generated branch.
+3. Calling the [deploy to GitHub Releases and CurseForge workflow](#14-deploy-to-github-releases-and-curseforge) with the generated tag, the appropriate release type, and the changelog branch input set to the generated branch.
 4. **AFTER** the workflow finishes, delete the generated branch.
 
 **Alpha & Beta Releases:**  
 Alpha and Beta Releases are designed to be simple, perhaps even more than Cutting Edge Builds. There is one step to making these releases.
-1. Calling the [release commit & deploy workflow](#67-release-commit--deploy) with the appropriate tag/version, release type, and perhaps the tag to compare to (although beta/alpha releases usually compare to the newest tag).
+1. Calling the [release commit & deploy workflow](#17-release-commit--deploy) with the appropriate tag/version, release type, and perhaps the tag to compare to (although beta/alpha releases usually compare to the newest tag).
 
 **Cutting Edge Builds:**  
 This just simply builds the pack, to allow for quick and worry-free builds. This is usually a two step process:
-1. Calling the [build pack workflow](#65-build-pack) with the release type set to `Cutting Edge Build`, and no other inputs set/changed. 
+1. Calling the [build pack workflow](#15-build-pack) with the release type set to `Cutting Edge Build`, and no other inputs set/changed. 
 2. Linking the workflow run to users, telling them to download the pack from the artifacts section, or downloading it yourself, and uploading the zips separately somewhere. The first option is recommended, although the second option may be more convenient for users.
