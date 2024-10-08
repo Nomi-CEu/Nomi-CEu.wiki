@@ -38,17 +38,99 @@ Below is an example of an update progression. Arrows point towards a newer versi
 Nightly Releases are always at a newer state, or the same state, as the latest Stable or Alpha/Beta Release.
 
 ## Section 2: Client Installation and Updating
+
 ### 2.1: Installation Setup
+
+Start by installing [Prism Launcher](https://prismlauncher.org/) in their official site. It is the recommended launcher for Nomi-CEu. You can also use other launchers, such as [MultiMC](https://multimc.org/) and [ATLauncher](https://atlauncher.com/).
+
+Nomi-CEu also requires Java 8 to be installed. There are several options for this, listed below.
+
+**Make sure you select Java 8 from the options above, install one for your operating system and architecture, and install a 64 bit one!**
+
+- [IBM Semeru](https://developer.ibm.com/languages/java/semeru-runtimes/downloads/) (Recommended)
+- [Azul Zulu](https://www.azul.com/downloads/?version=java-8-lts&package=jdk#zulu) (Recommended for Arm Macs)
+
+You may install a JDK or a JRE version.
 
 ### 2.2: Stable or Alpha/Beta Installation
 
+Below instructions are for Prism Launcher. For other launchers, you can install via your launcher's CurseForge integration, or import client zips downloaded from [CurseForge](https://www.curseforge.com/minecraft/modpacks/nomi-ceu/files/all?page=1&pageSize=20) or [GitHub](https://github.com/Nomi-CEu/Nomi-CEu/releases).
+
+Ensure the selected Java Version is your installed Java 8!
+
+#### Prism Installation
+1. Click 'Add Instance' in the top left
+2. Select 'CurseForge' in the sidebar
+3. Search 'Nomifactory CEu' in the search bar
+4. Select Nomi-CEu, and select your desired version in the bottom right
+5. Give your instance a descriptive name, desirably including the version number
+6. Click OK
+
 ### 2.3: Nightly Installation
+
+If you want to install the nightly version of the pack for testing purposes, its link is available [here](https://nightly.link/Nomi-CEu/Nomi-CEu/workflows/testbuildpack/main). For all launchers, simply download the client zip and import into your launcher.
+
+#### Prism Installation
+1. Download the latest client nightly zip
+2. Click 'Add Instance' in the top left
+3. Select 'Import' in the sidebar
+4. Click 'Browse' in the right, select the downloaded zip
+5. Click OK
 
 ### 2.4: Cleanroom Installation
 
+Cleanroom offers multple benefits over a regular install, including faster game loading, increase in fps, and reduced memory usage. Note however, that this is in beta, and more issues will occur!
+
+To install Nomi-CEu with Cleanroom:
+1. Install Nomi-CEu, Nightly or Stable/Alpha/Beta
+2. Run your Nomi-CEu instance _once_
+3. Install [Java 21](https://adoptium.net/en-GB/temurin/releases/?os=any&arch=x64&package=jre)
+4. Download [CleanroomMMC](https://github.com/CleanroomMC/Cleanroom/releases) instance .zip
+5. In Prism, `Add Instance ➜ Import ➜ Cleanroom_MMC.zip`.
+6. Edit the instance ➜ `Settings` ➜ `Java Installation` ➜ set to your Java 21 path (/bin/javaw.exe).
+7. Allocate 4000-6000 MB for both memory settings.
+8. Set `Java Arguments` to `-XX:+UseZGC -XX:+ZGenerational`
+9. Launch CleanroomMMC instance _once_.
+10. Transfer the `minecraft/` folder from _Nomi-CEu_ to `.minecraft/` in _CleanroomMMC_. Consider using [Link Shell Extension](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html) for a "Junction".
+11. Disable the mods `mixinbooter` & `configanytime`
+12. Add the latest release of (Fugue)[https://github.com/CleanroomMC/Fugue/releases]
+13. Add the newest version of (Scalar)[https://github.com/CleanroomMC/Scalar/releases]
+
 ### 2.5: Changing the Mode
+There is a secondary mode to this game, called Expert Mode. See [the Readme](https://github.com/Nomi-CEu/Nomi-CEu#expert-mode) for more details.
+
+Note: if you are playing on a server, your instance's mode must match that of the server!
+
+If you would like to change to this mode, follow the below steps:
+
+#### Windows:
+
+1.  **(CurseForge Downloads Only)** Download the script [here](https://raw.githubusercontent.com/Nomi-CEu/Nomi-CEu/main/pack-mode-switcher.bat), and save it to the root directory of the pack (the same level as `\config`).
+2.  Run the pack mode switcher in a terminal with `./pack-mode-switcher.bat`
+
+#### Mac/Linux:
+
+1.  **(CurseForge Downloads Only)** Run `curl -O https://raw.githubusercontent.com/Nomi-CEu/Nomi-CEu/main/pack-mode-switcher.sh` to download the script, or download it [here](https://raw.githubusercontent.com/Nomi-CEu/Nomi-CEu/main/pack-mode-switcher.sh).
+2.  Run `chmod +x pack-mode-switcher.sh; sh pack-mode-switcher.sh` in the pack root directory (the one containing `/config`).
+
+#### Manual installation instructions are available [here](https://github.com/Nomi-CEu/Nomi-CEu/blob/main/overrides/README.md).
 
 ### 2.6: Updating
+To update to a newer version, make a new instance of Nomi-CEu of the version you are updating.
+
+**Do NOT use the `Update` button in your launcher as it is built naively and will break your pack**!
+
+You might also want to copy your existing saved data:
+
+File | Description
+-----|------------
+`minecraft/saves` directory | Single Player Worlds
+`minecraft/resourcepacks` directory | Resource Packs
+`minecraft/options.txt` | Minecraft settings, like keybinds, selected resource packs, video options, etc.
+`minecraft/journeymap` directory | Journeymap waypoints and map data
+`minecraft/hei_bookmarks.ini` | HEI Bookmarks 
+
+To automate this process, feel free to use one of the migration scripts provided by this project: [NomiUpdater](https://github.com/Nomi-CEu/NomiUpdater). Whilst this is an official script, it is not well polished, and any issues should go to the migrator project's [issues page](https://github.com/Nomi-CEu/NomiUpdater/issues).
 
 ## Section 3: Server Installation and Updating
 ### 3.1: Installation Setup
