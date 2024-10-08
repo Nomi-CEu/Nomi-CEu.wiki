@@ -121,7 +121,14 @@ If you would like to change to this mode, follow the below steps:
 
 #### Manual installation instructions are available [here](https://github.com/Nomi-CEu/Nomi-CEu/blob/main/overrides/README.md).
 
-### 2.6: Updating
+### 2.6: Customisation
+Nomi-CEu offers integration for some 'Addon Mods', which you can just add to your instance, and their recipes will be adjusted.
+
+See [the Readme](https://github.com/Nomi-CEu/Nomi-CEu#addon-mods) for more details.
+
+You might also want to set `B:onDemandAnimatedTextures` to false in `config/loliasm.cfg`. This will fix issues you may have with animated textures, but this could cause lag issues on AMD GPUs with outdated drivers.
+
+### 2.7: Updating
 To update to a newer version, make a new instance of Nomi-CEu of the version you are updating.
 
 **Do NOT use the `Update` button in your launcher as it is built naively and will break your pack**!
@@ -151,6 +158,10 @@ To install a Nomi-CEu server, follow the below steps:
 ### 3.2: Cleanroom Installation
 
 ### 3.3: Using SpongeForge
+Although Nomi-CEu does not officially support SpongeForge, you should be able to get your server running with SpongeForge with these simple steps:
+1. Download the latest [SpongeForge for 1.12](https://spongepowered.org/downloads/spongeforge?minecraft=1.12.2&offset=0)
+2. Set `B:threadPriorityFix` to false in `config/loliasm.cfg`
+3. Set `B:"Entity Tracker"` to false in `config/Universal Tweaks - Bugfixes.cfg`
 
 ### 3.4: Changing the Mode
 There is a secondary mode to this game, called Expert Mode. See [the Readme](https://github.com/Nomi-CEu/Nomi-CEu#expert-mode) for more details.
