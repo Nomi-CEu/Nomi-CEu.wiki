@@ -1,7 +1,7 @@
 ### 1.4: Server Setup Information
 #### Downloading the Server
 1. Download the latest server zip file from [GitHub](https://github.com/Nomi-CEu/nomi-ceu/releases) or [CurseForge](https://www.curseforge.com/minecraft/modpacks/nomi-ceu/files).
-2. Extract it.
+2. Extract it
 
 #### Changing the Mode (Optional)
 If you would like to play on Expert Mode, follow the below steps:
