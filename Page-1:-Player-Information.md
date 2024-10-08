@@ -128,6 +128,8 @@ See [the Readme](https://github.com/Nomi-CEu/Nomi-CEu#addon-mods) for more detai
 
 You might also want to set `B:onDemandAnimatedTextures` to false in `config/loliasm.cfg`. This will fix issues you may have with animated textures, but this could cause lag issues on AMD GPUs with outdated drivers.
 
+**Talk about Essential, and add some recommended resource packs!**
+
 ### 2.7: Updating
 To update to a newer version, make a new instance of Nomi-CEu of the version you are updating.
 
