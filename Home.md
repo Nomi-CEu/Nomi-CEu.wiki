@@ -27,7 +27,7 @@ This will be expanded in the future, but currently just contains the Contributin
 
 <hr>
 
-**[Part 2: Maintainer Documentation](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information)**
+**[Part 3: Maintainer Documentation](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information)**
 - **[1. Workflows Documentation](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#section-6-workflows-documentation)**
   - [1.1. General Information](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#61-general-information)
   - [1.2. Create Changelog](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#62-create-changelog)
