@@ -28,17 +28,17 @@ This will be expanded in the future, but currently just contains the Contributin
 <hr>
 
 **[Part 3: Maintainer Documentation](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information)**
-- **[1. Workflows Documentation](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#section-6-workflows-documentation)**
-  - [1.1. General Information](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#61-general-information)
-  - [1.2. Create Changelog](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#62-create-changelog)
-  - [1.3. Create Release Commit](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#63-create-release-commit)
-  - [1.4. Deploy to GitHub Releases & CurseForge](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#64-deploy-to-github-releases-and-curseforge)
-  - [1.5. Build Pack](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#65-build-pack)
-  - [1.6. Create Release Commit & Changelog](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#66-create-release-commit--changelog)
-  - [1.7. Release Commit & Deploy](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#67-release-commit--deploy)
-  - [1.8. Update Quest Book Jsons and Lang](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#68-update-quest-book-jsons-and-lang)
-  - [1.9. Un-Callable Workflows](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#69-un-callable-workflows)
-  - [1.10: Typical Usage](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#610-typical-usage)
+- **[1. Workflows Documentation](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#section-1-workflows-documentation)**
+  - [1.1. General Information](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#11-general-information)
+  - [1.2. Create Changelog](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#12-create-changelog)
+  - [1.3. Create Release Commit](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#13-create-release-commit)
+  - [1.4. Deploy to GitHub Releases & CurseForge](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#14-deploy-to-github-releases-and-curseforge)
+  - [1.5. Build Pack](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#15-build-pack)
+  - [1.6. Create Release Commit & Changelog](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#16-create-release-commit--changelog)
+  - [1.7. Release Commit & Deploy](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#17-release-commit--deploy)
+  - [1.8. Update Quest Book Jsons and Lang](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#18-update-quest-book-jsons-and-lang)
+  - [1.9. Un-Callable Workflows](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#19-un-callable-workflows)
+  - [1.10: Typical Usage](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Maintainer-Information#110-typical-usage)
 
 **More to come, especially after the move to GroovyScript & Nomi Labs!**
 **Contributions to this file are extremely welcome!**
