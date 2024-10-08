@@ -1,4 +1,5 @@
-### 1.4: Server Setup Information
+## Section 2: Server Information
+### 2.1: Server Setup Information
 #### Downloading the Server
 1. Download the latest server zip file from [GitHub](https://github.com/Nomi-CEu/nomi-ceu/releases) or [CurseForge](https://www.curseforge.com/minecraft/modpacks/nomi-ceu/files).
 2. Extract it
@@ -29,7 +30,7 @@ Note: Please ensure the server is not running whilst doing this! If it is runnin
 #### Other
 - If you wish to play on your server outside of your network, you will need to setup port-forwarding. That is out of the scope of this file, and you should be aware of the risks that are created when you do this. 
 
-### 1.5: Server Admin Information
+### 2.2: Server Admin Information
 #### Island Cakes
 There are Island Cakes available, which sends each team to a different void island. To set this up:
 - Setup a way for players to go to their islands. The recommend way to do this is:
