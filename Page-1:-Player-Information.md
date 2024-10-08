@@ -6,12 +6,12 @@
 #### Changing the Mode (Optional)
 If you would like to play on Expert Mode, follow the below steps:
 1. Download the Pack Mode Switcher Script **(CurseForge Download ONLY)**
-  - [Windows Download](https://raw.githubusercontent.com/Nomi-CEu/Nomi-CEu/refs/heads/main/pack-mode-switcher.bat)
-  - [Mac/Linux Download](https://raw.githubusercontent.com/Nomi-CEu/Nomi-CEu/refs/heads/main/pack-mode-switcher.sh)
-  - Save it to the Server Folder (the one containing `config` and `config-overrides`)
+    - [Windows Download](https://raw.githubusercontent.com/Nomi-CEu/Nomi-CEu/refs/heads/main/pack-mode-switcher.bat)
+    - [Mac/Linux Download](https://raw.githubusercontent.com/Nomi-CEu/Nomi-CEu/refs/heads/main/pack-mode-switcher.sh)
+    - Save it to the Server Folder (the one containing `config` and `config-overrides`)
 2. Run the Script
-  - Windows: `./pack-mode-switcher.bat` (Terminal)
-  - Mac/Linux: `chmod +x pack-mode-switcher.sh; sh pack-mode-switcher.sh` (Terminal)
+    - Windows: `./pack-mode-switcher.bat` (Terminal)
+    - Mac/Linux: `chmod +x pack-mode-switcher.sh; sh pack-mode-switcher.sh` (Terminal)
 3. Follow On Screen Prompts to Change to Desired Mode
 
 Note: Please ensure the server is not running whilst doing this! If it is running, restart the server after running the switcher script!
