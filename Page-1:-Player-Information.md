@@ -92,17 +92,14 @@ To install Nomi-CEu with Cleanroom, you must first install Java 21. For this, [A
 Below is the installation instructions for Prism Launcher. The process is similar for other launchers; see the [Cleanroom GitHub Page](https://github.com/CleanroomMC/Cleanroom) for more details.
 
 1. Install Nomi-CEu, Nightly or Stable/Alpha/Beta
-2. Run your Nomi-CEu instance _once_
-3. Download [CleanroomMMC](https://github.com/CleanroomMC/Cleanroom/releases) mmc instance zip
-4. In Prism, `Add Instance ➜ Import ➜ Cleanroom_MMC.zip`.
-5. Edit the instance ➜ `Settings` ➜ `Java Installation` ➜ set to your Java 21 path (/bin/javaw.exe).
-6. Allocate 4000-6000 MB for both memory settings.
-7. Set `Java Arguments` to `-XX:+UseZGC -XX:+ZGenerational`
-8. Launch CleanroomMMC instance _once_.
-9. Transfer the `minecraft/` folder from _Nomi-CEu_ to `.minecraft/` in _CleanroomMMC_.
-10. Disable or delete the mods `mixinbooter` & `configanytime`
-11. Add the latest version of [Fugue](https://github.com/CleanroomMC/Fugue/releases)
-12. Add the newest version of [Scalar](https://github.com/CleanroomMC/Scalar/releases)
+2. Download [CleanroomMMC](https://github.com/CleanroomMC/Cleanroom/releases) mmc instance zip
+3. In Prism, `Add Instance ➜ Import ➜ Cleanroom_MMC.zip`.
+4. Edit the instance ➜ `Settings` ➜ `Java Installation` ➜ set to your Java 21 path (/bin/javaw.exe).
+5. Set `Java Arguments` to `-XX:+UseZGC -XX:+ZGenerational`
+6. Copy the `minecraft/` folder from _Nomi-CEu_ to _CleanroomMMC_. Replace existing `minecraft/` or `.minecraft/` folders, if they exist.
+7. Disable or delete the mods `mixinbooter` & `configanytime`
+8. Add the latest version of [Fugue](https://github.com/CleanroomMC/Fugue/releases)
+9. Add the newest version of [Scalar](https://github.com/CleanroomMC/Scalar/releases)
 
 ### 2.5: Changing the Mode
 There is a secondary mode to this game, called Expert Mode. See [the Readme](https://github.com/Nomi-CEu/Nomi-CEu#expert-mode) for more details.
