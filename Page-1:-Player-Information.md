@@ -129,7 +129,7 @@ Nomi-CEu offers integration for some 'Addon Mods', which you can just add to you
 
 See [the Readme](https://github.com/Nomi-CEu/Nomi-CEu#addon-mods) for more details.
 
-An addon mod not included in that list is the [Essential Mod](https://essential.gg/en). Although it is not officially supported by Nomi-CEu, you should be able to simply add it into your instance, allowing for an easy way to play with a couple friends.
+An addon mod not included in that list is the [Essential Mod](https://essential.gg/en). Although it is not officially supported by Nomi-CEu, you should be able to simply add it into your instance, allowing for an easy way to play with a couple friends. If you add the Essential Mod, also delete or disable the `CustomMainMenu` mod, to fix issues with conflicting main menus.
 
 #### Config Changes
 You might want to set `B:onDemandAnimatedTextures` to false in `config/loliasm.cfg`. This will fix issues you may have with animated textures, but this could cause lag issues on AMD GPUs with outdated drivers.
