@@ -192,7 +192,7 @@ This section includes some brief tips and tricks designed to make your Nomi-CEu 
 **Note:** If you wish to play on your server outside of your network, you will need to setup port-forwarding. That is out of the scope of this file, and you should be aware of the risks that are created when you do this. 
 
 To install a Nomi-CEu server, follow the below steps:
-1. Ensure Java 8 is installed. See [#installing-java-8] for more details!
+1. Ensure Java 8 is installed. See [Installing Java 8](#installing-java-8) for more details!
 1. Download the latest server zip file from your [Chosen Version](#section-1-choosing-a-version)
 2. Extract it
 
