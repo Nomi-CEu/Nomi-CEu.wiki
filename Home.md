@@ -3,6 +3,31 @@ Welcome to the Nomi-CEu wiki!
 **Only read the parts relevant to you!**
 
 ## Table Of Contents
+**[Part 1: Player Information](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information)**
+- **[1. Choosing a Version](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#section-1-choosing-a-version)
+  - [1.1. Release Types](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#11-release-types)
+  - [1.2. Which One is Newer?](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#12-which-one-is-newer)
+- **[2. Client Installation and Updating](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#section-2-client-installation-and-updating)
+  - [2.1. Installation Setup](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#21-installation-setup)
+  - [2.2. Stable or Alpha/Beta Installation](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#22-stable-or-alphabeta-installation)
+  - [2.3. Nightly Installation](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#23-nightly-installation)
+  - [2.4. Cleanroom Installation](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#24-cleanroom-installation)
+  - [2.5. Changing the Mode](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#25-changing-the-mode)
+  - [2.6. Customisation](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#26-customisation)
+  - [2.7. Updating](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#27-updating)
+  - [2.8. Tips and Tricks](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#28-tips-and-tricks)
+- **[3. Server Installation and Updating](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#section-3-server-installation-and-updating)
+  - [3.1. Installation](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#31-installation)
+  - [3.2. Cleanroom Installation](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#32-cleanroom-installation)
+  - [3.3. Using SpongeForge](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#33-using-spongeforge)
+  - [3.4. Changing the Mode](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#34-changing-the-mode)
+  - [3.5. Launching the Server](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#35-launching-the-server)
+  - [3.6. Server Options](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#36-server-options)
+- **[4. Server Admin Information](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#section-4-server-admin-information)
+  - [4.1. Island Cakes](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#41-island-cakes)
+
+<hr>
+
 **[Part 2: Contributing Information](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Contributing-Information)**
 - **[1. Contributing Rules and Guidelines](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Contributing-Information#section-1-contributing-rules-and-guidelines)**
   - [1.1. Introduction](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Contributing-Information#11-introduction)
