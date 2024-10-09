@@ -2,6 +2,14 @@ Welcome to the Nomi-CEu wiki!
 
 **Only read the parts relevant to you!**
 
+## Recommended Articles for New Players (In This Order)
+- [2.1. Installation Setup](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#21-installation-setup)
+- [2.2. Stable or Alpha/Beta Installation](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#22-stable-or-alphabeta-installation)
+- [2.5. Changing the Mode](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#25-changing-the-mode)
+- [2.6. Customisation](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#26-customisation)
+- [2.7. Updating](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#27-updating)
+- [2.8. Tips and Tricks](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#28-tips-and-tricks)
+
 ## Table Of Contents
 **[Part 1: Player Information](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information)**
 - **[1. Choosing a Version](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#section-1-choosing-a-version)**
