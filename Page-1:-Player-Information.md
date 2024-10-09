@@ -88,10 +88,12 @@ Note: if you are playing on a server, you can mix and match. For example, your c
 #### Installing Java 21
 To install Nomi-CEu with Cleanroom, you must first install Java 21. For this, [Adoptium Temerin](https://adoptium.net/en-GB/temurin/archive/) is Recommended, or use [Azul Zulu](https://www.azul.com/downloads/?version=java-21-lts&package=jdk#zulu) for Arm Macs.
 
-#### Installation Procedure
+#### Installation Procedure (Prism)
+Below is the installation instructions for Prism Launcher. The process is similar for other launchers; see the [Cleanroom GitHub Page](https://github.com/CleanroomMC/Cleanroom) for more details.
+
 1. Install Nomi-CEu, Nightly or Stable/Alpha/Beta
 2. Run your Nomi-CEu instance _once_
-3. Download [CleanroomMMC](https://github.com/CleanroomMC/Cleanroom/releases) instance .zip
+3. Download [CleanroomMMC](https://github.com/CleanroomMC/Cleanroom/releases) mmc instance zip
 4. In Prism, `Add Instance ➜ Import ➜ Cleanroom_MMC.zip`.
 5. Edit the instance ➜ `Settings` ➜ `Java Installation` ➜ set to your Java 21 path (/bin/javaw.exe).
 6. Allocate 4000-6000 MB for both memory settings.
@@ -99,7 +101,7 @@ To install Nomi-CEu with Cleanroom, you must first install Java 21. For this, [A
 8. Launch CleanroomMMC instance _once_.
 9. Transfer the `minecraft/` folder from _Nomi-CEu_ to `.minecraft/` in _CleanroomMMC_. Consider using [Link Shell Extension](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html) for a "Junction".
 10. Disable the mods `mixinbooter` & `configanytime`
-11. Add the latest release of (Fugue)[https://github.com/CleanroomMC/Fugue/releases]
+11. Add the latest version of (Fugue)[https://github.com/CleanroomMC/Fugue/releases]
 12. Add the newest version of (Scalar)[https://github.com/CleanroomMC/Scalar/releases]
 
 ### 2.5: Changing the Mode
