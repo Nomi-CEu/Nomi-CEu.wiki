@@ -31,8 +31,8 @@ Welcome to the Nomi-CEu wiki!
   - [3.4. Changing the Mode](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#34-changing-the-mode)
   - [3.5. Launching the Server](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#35-launching-the-server)
   - [3.6. Server Options](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#36-server-options)
-- **[4. Server Admin Information](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#section-4-server-admin-information)
-  - [4.1. Island Cakes](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#41-island-cakes)**
+- **[4. Server Admin Information](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#section-4-server-admin-information)**
+  - [4.1. Island Cakes](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Page-1:-Player-Information#41-island-cakes)
 
 <hr>
 
