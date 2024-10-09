@@ -181,6 +181,14 @@ File | Description
 
 To automate this process, feel free to use one of the migration scripts provided by this project: [NomiUpdater](https://github.com/Nomi-CEu/NomiUpdater). Whilst this is an official script, it is not well polished, and any issues should go to the migrator project's [issues page](https://github.com/Nomi-CEu/NomiUpdater/issues).
 
+### 2.8: Tips and Tricks
+This section includes some brief tips and tricks designed to make your Nomi-CEu experience as fun as possible!
+- Read the Quest Book!
+    - You can right click whilst holding the quest book item in your hand to view the quest book.
+    - You can also access the quest book by pressing the Grave (~) key, located on the top left of your keyboard
+- Join our [Discord](https://discord.com/invite/zwQzqP8b6q)
+    - Our community is very helpful and friendly! Post your progress, get advice, and finally debug that problem!
+
 ## Section 3: Server Installation and Updating
 ### 3.1: Installation
 
