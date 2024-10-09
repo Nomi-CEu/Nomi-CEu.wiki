@@ -192,6 +192,25 @@ To install a Nomi-CEu server, follow the below steps:
 2. Extract it
 
 ### 3.2: Cleanroom Installation
+Cleanroom offers multple benefits over a regular install, including faster game loading, increase in fps, and reduced memory usage. Note however, that this is in beta, and more issues will occur!
+
+Note: if you are playing on a server, you can mix and match. For example, your client can run on Cleanroom, and your server can run normally, or vice versa.
+
+#### Installing Java 21
+To install Nomi-CEu with Cleanroom, you must first install Java 21. For this, [Adoptium Temerin](https://adoptium.net/en-GB/temurin/archive/) is Recommended, or use [Azul Zulu](https://www.azul.com/downloads/?version=java-21-lts&package=jdk#zulu) for Arm Macs.
+
+#### Installation Procedure
+1. Install Nomi-CEu, Nightly or Stable/Alpha/Beta
+2. Download [CleanroomMMC](https://github.com/CleanroomMC/Cleanroom/releases) installer jar
+3. Run the installer jar (If you are on mac, you may have to [approve it](https://support.apple.com/en-au/guide/mac-help/mh40616/mac))
+4. Select your extracted server zip folder
+5. Ignore the warning about files being already present, press OK
+6. Wait for installation to finish
+7. Disable or delete the mods `mixinbooter` & `configanytime`
+8. Add the latest version of [Fugue](https://github.com/CleanroomMC/Fugue/releases)
+9. Add the newest version of [Scalar](https://github.com/CleanroomMC/Scalar/releases)
+10. Edit your launchscript (`launch.bat` or `launch.sh`):
+    - Change the `FORGEJAR` variable to be the name of the Cleanroom Jar (e.g., for Cleanroom 0.2.3 Alpha, `cleanroom-0.2.3-alpha.jar`)
 
 ### 3.3: Using SpongeForge
 Although Nomi-CEu does not officially support SpongeForge, you should be able to get your server running with SpongeForge with these simple steps:
@@ -216,7 +235,7 @@ If you would like to change to this mode, follow the below steps:
 1. Run the `launch.bat` script (Windows) or the `launch.sh` script (Mac/Linux) to launch the server. These two scripts are called the **launchscripts**. (You may have to run `chmod +x launch.sh` on Mac/Linux first)
 2. The first time you do this, the server will crash. To fix this, open the `eula.txt` file, and change the value from false to true.
 
-Note: If you receive an error saying you have the wrong java version installed, make sure your terminal is currently using Java 8 as the default, or customise the launchscript to use the java executable directly. [SDKMAN!](https://sdkman.io/) is recommended for the first option, which runs on Mac, Linux, and Windows through [WSL](https://learn.microsoft.com/en-us/windows/wsl/install), and allows you to change your default java easily, on the fly.
+Note: If you receive an error saying you have the wrong java version installed, make sure your terminal is currently using Java 8 (or Java 21 for Cleanroom Installation) as the default, or customise the launchscript to use the java executable directly. [SDKMAN!](https://sdkman.io/) is recommended for the first option, which runs on Mac, Linux, and Windows through [WSL](https://learn.microsoft.com/en-us/windows/wsl/install), and allows you to change your default java easily, on the fly.
 
 ### 3.6: Server Options
 - You can set your server RAM by changing the options in the launchscript. These are lines ***16 and 17*** for both launchscripts.
