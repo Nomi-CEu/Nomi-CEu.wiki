@@ -93,10 +93,10 @@ Below is the installation instructions for Prism Launcher. The process is simila
 
 1. Install Nomi-CEu, Nightly or Stable/Alpha/Beta
 2. Download [CleanroomMMC](https://github.com/CleanroomMC/Cleanroom/releases) mmc instance zip
-3. In Prism, `Add Instance ➜ Import ➜ Cleanroom_MMC.zip`.
+3. In Prism, Import the Downloaded Zip. (See [Nightly Installation](#23-nightly-installation) for how to do this!)
 4. Edit the instance ➜ `Settings` ➜ `Java Installation` ➜ set to your Java 21 path (/bin/javaw.exe).
 5. Set `Java Arguments` to `-XX:+UseZGC -XX:+ZGenerational`
-6. Copy the `minecraft/` folder from _Nomi-CEu_ to _CleanroomMMC_. Replace existing `minecraft/` or `.minecraft/` folders, if they exist.
+6. Copy the `minecraft/` folder from _Nomi-CEu_ to _CleanroomMMC_. Delete existing `minecraft/` or `.minecraft/` folders, if they exist.
 7. Disable or delete the mods `mixinbooter` & `configanytime`
 8. Add the latest version of [Fugue](https://github.com/CleanroomMC/Fugue/releases)
 9. Add the newest version of [Scalar](https://github.com/CleanroomMC/Scalar/releases)
