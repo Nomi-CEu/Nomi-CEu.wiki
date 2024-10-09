@@ -99,10 +99,10 @@ Below is the installation instructions for Prism Launcher. The process is simila
 6. Allocate 4000-6000 MB for both memory settings.
 7. Set `Java Arguments` to `-XX:+UseZGC -XX:+ZGenerational`
 8. Launch CleanroomMMC instance _once_.
-9. Transfer the `minecraft/` folder from _Nomi-CEu_ to `.minecraft/` in _CleanroomMMC_. Consider using [Link Shell Extension](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html) for a "Junction".
-10. Disable the mods `mixinbooter` & `configanytime`
-11. Add the latest version of (Fugue)[https://github.com/CleanroomMC/Fugue/releases]
-12. Add the newest version of (Scalar)[https://github.com/CleanroomMC/Scalar/releases]
+9. Transfer the `minecraft/` folder from _Nomi-CEu_ to `.minecraft/` in _CleanroomMMC_.
+10. Disable or delete the mods `mixinbooter` & `configanytime`
+11. Add the latest version of [Fugue](https://github.com/CleanroomMC/Fugue/releases)
+12. Add the newest version of [Scalar](https://github.com/CleanroomMC/Scalar/releases)
 
 ### 2.5: Changing the Mode
 There is a secondary mode to this game, called Expert Mode. See [the Readme](https://github.com/Nomi-CEu/Nomi-CEu#expert-mode) for more details.
