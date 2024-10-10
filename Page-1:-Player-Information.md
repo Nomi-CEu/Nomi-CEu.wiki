@@ -52,6 +52,8 @@ Nomi-CEu also requires Java 8 to be installed. There are several options for thi
 - [IBM Semeru](https://developer.ibm.com/languages/java/semeru-runtimes/downloads/) (Recommended)
 - [Azul Zulu](https://www.azul.com/downloads/?version=java-8-lts&package=jdk#zulu) (Recommended for Arm Macs)
 
+Note: If you game crashes with the IBM Semeru Java, please install [Adoptium Temeru](https://adoptium.net/en-GB/temurin/releases/?os=any&arch=any&package=jdk&version=8) instead.
+
 You may install a JDK or a JRE version.
 
 ### 2.2: Stable or Alpha/Beta Installation
