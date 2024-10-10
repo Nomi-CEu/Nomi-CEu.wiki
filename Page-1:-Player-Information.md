@@ -139,12 +139,12 @@ You might want to set `B:onDemandAnimatedTextures` to false in `config/loliasm.c
 #### Resource Packs
 There are many resource packs available, which cover some mods that are in Nomi-CEu, or cover custom textures in Nomi-CEu itself. Recommended resource packs include:
 **Faithful Resource Packs**
-- [Faithful32-GTCEu](https://github.com/marisathewitch/Faithful32-GTCEu)
+- [Faithful32-GTCEu](https://github.com/marisathewitch/Faithful32-GTCEu) (Download: Release -> Source Code (Zip))
 - [Faithful32 1.12 Modded](https://github.com/F32Organization/Faithful32-1.12.2) (Non-GTCEu Textures, Apply the GTCEu version above this)
 - [Faithful Vanilla](https://faithfulpack.net/) (For Vanilla Textures)
 
 **Clarity Resource Packs**
-- [Circuit Retexture CEu]([UserNM_GregCEu_Circuit_x32.zip](https://github.com/user-attachments/files/17300134/UserNM_GregCEu_Circuit_x32.zip)) (Retextures circuits, so its easy to tell what tier it is)
+- [Circuit Retexture CEu](https://github.com/user-attachments/files/17300134/UserNM_GregCEu_Circuit_x32.zip) (Retextures circuits, so its easy to tell what tier it is)
 - [Visible Ores v16](https://github.com/marisathewitch/Visible-Ores-GTCEu-1.12.2/blob/main/Visible_Ores_16x16.zip) (Easy to spot ores, 16x16 version)
 - [Visible Ores v32](https://github.com/marisathewitch/Visible-Ores-GTCEu-1.12.2/blob/main/Visible_Ores_32x32.zip) (Easy to spot ores, 32x32 version)
 
