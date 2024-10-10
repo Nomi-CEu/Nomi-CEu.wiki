@@ -68,7 +68,7 @@ Ensure the selected Java Version is your installed Java 8!
 5. Give your instance a descriptive name, desirably including the version number
 6. Click OK
 
-**To select java installation:**   
+#### To select Java Installation (Prism)
 Instance -> Edit -> Settings -> Tick Java Installation -> Auto Detect -> Select Java Installation -> Click OK
 
 ### 2.3: Nightly Installation
