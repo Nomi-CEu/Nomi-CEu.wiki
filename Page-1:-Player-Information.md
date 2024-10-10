@@ -47,12 +47,10 @@ Start by installing [Prism Launcher](https://prismlauncher.org/) in their offici
 #### Installing Java 8
 Nomi-CEu also requires Java 8 to be installed. There are several options for this, listed below.
 
-**Make sure you select Java 8 from the options above, install one for your operating system and architecture, and install a 64 bit one!**
+**Make sure you install one for your operating system and architecture, and install a 64 bit one! If you are using Windows, that means you must install one labelled for `x64`, and the `msi` version.**
 
-- [IBM Semeru](https://developer.ibm.com/languages/java/semeru-runtimes/downloads/) (Recommended)
+- [Adoptium Temurin](https://adoptium.net/en-GB/temurin/releases/?os=any&arch=any&package=jdk&version=8) (Recommended)
 - [Azul Zulu](https://www.azul.com/downloads/?version=java-8-lts&package=jdk#zulu) (Recommended for Arm Macs)
-
-Note: If you game crashes with the IBM Semeru Java, please install [Adoptium Temurin](https://adoptium.net/en-GB/temurin/releases/?os=any&arch=any&package=jdk&version=8) instead.
 
 You may install a JDK or a JRE version.
 
@@ -69,6 +67,9 @@ Ensure the selected Java Version is your installed Java 8!
 4. Select Nomi-CEu, and select your desired version in the bottom right
 5. Give your instance a descriptive name, desirably including the version number
 6. Click OK
+
+**To select java installation:**
+Instance -> Edit -> Settings -> Tick Java Installation -> Auto Detect -> Select Java Installation -> Click OK
 
 ### 2.3: Nightly Installation
 
