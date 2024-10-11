@@ -201,8 +201,10 @@ To install a Nomi-CEu server, follow the below steps:
 1. Download the latest server zip file from your [Chosen Version](#section-1-choosing-a-version)
 2. Extract it
 
+If you are using a server hoster, follow instructions from them.
+
 ### 3.2: Cleanroom Installation
-Cleanroom offers multple benefits over a regular install, including faster game loading, increase in fps, and reduced memory usage. Note however, that this is in beta, and more issues will occur!
+Cleanroom offers multiple benefits over a regular install, including faster game loading, increase in fps, and reduced memory usage. Note however, that this is in beta, and more issues will occur!
 
 Note: if you are playing on a server, you can mix and match. For example, your client can run on Cleanroom, and your server can run normally, or vice versa.
 
@@ -255,6 +257,12 @@ Note: If you receive an error saying you have the wrong java version installed, 
 - You can enable the MC Server GUI by removing `nogui` in the launchscript. This is done in line ***20*** for both launchscripts.
 - There are many options of which you can change in your `server.properties` file, such as changing the description (change the `motd` value).
 - You can change the server icon by replacing the `server-icon.png` file. Note that the icon must be ***64 by 64***.
+
+### 3.7: Updating a Server
+To update a server, please create a new server folder, or instance. Copy over saved data:
+- `world/`, The World Data
+- `local/`, Changed FTB Utils Settings (Optional)
+- `server.properties`, Changed Server Properties (Optional)
 
 ## Section 4: Server Admin Information
 ### 4.1: Island Cakes
