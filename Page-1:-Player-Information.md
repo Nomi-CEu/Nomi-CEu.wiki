@@ -178,7 +178,8 @@ File | Description
 `minecraft/saves` directory | Single Player Worlds
 `minecraft/resourcepacks` directory | Resource Packs
 `minecraft/options.txt` | Minecraft settings, like keybinds, selected resource packs, video options, etc.
-`minecraft/journeymap` directory | Journeymap waypoints and map data
+`minecraft/journeymap` directory | JourneyMap Waypoints and Map Data
+`minecraft/visualores` directory | VisualOres Data
 `minecraft/hei_bookmarks.ini` | HEI Bookmarks 
 
 To automate this process, feel free to use one of the migration scripts provided by this project: [NomiUpdater](https://github.com/Nomi-CEu/NomiUpdater). Whilst this is an official script, it is not well polished, and any issues should go to the migrator project's [issues page](https://github.com/Nomi-CEu/NomiUpdater/issues).
