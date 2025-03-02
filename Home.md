@@ -44,7 +44,7 @@ Welcome to the Nomi-CEu wiki!
   - [1.3. Guidelines](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Contributing-Information#13-guidelines)
 - **[2. Quest Book Contributing](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Contributing-Information#section-2-quest-book-contributing)**
   - [2.1. Introduction](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Contributing-Information#21-introduction)
-  - [2.2. Development Json Files](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Contributing-Information#22-development-json-files)
+  - [2.2. Embeds](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Contributing-Information#22-embeds)
   - [2.3. Setting It Up](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Contributing-Information#23-setting-it-up)
   - [2.4. Guidelines](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Contributing-Information#24-guidelines)
 - **[3. Script and Config Contributing](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Contributing-Information#section-3-script-and-config-contributing)**
