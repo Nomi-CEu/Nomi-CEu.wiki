@@ -61,6 +61,9 @@ Quest Book Editing is probably the easiest, but extremely important, contributio
 
 Make sure you read the [Guidelines](#13-guidelines)! Especially for the quest book, profanity should not be present.
 
+### 2.2: Embeds
+Nomi-CEu, supports, via Nomi Labs, embedding copyable text and links in the description. See the [Nomi Labs Wiki](https://github.com/Nomi-CEu/Nomi-Labs/wiki/Custom-Better-Questing-Unofficial-Embeds) for more information.
+
 ### 2.3: Setting it Up
 1. **Read through the steps in [1.2: Setting It Up](#12-setting-it-up). Follow steps 1 and 3.**
    - If you decide to update your instance to the current GitHub state, you will need to update the [Development Json Files](#22-development-json-files), from the GitHub version.
