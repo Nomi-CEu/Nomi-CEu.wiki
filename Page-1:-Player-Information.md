@@ -94,6 +94,9 @@ To install Nomi-CEu with Cleanroom, you must first install Java 21. For this, [A
 #### Installation Procedure (Prism)
 Below is the installation instructions for Prism Launcher. The process is similar for other launchers; see the [Cleanroom GitHub Page](https://github.com/CleanroomMC/Cleanroom) for more details.
 
+> [!CAUTION]
+> Do not use CleanroomMC Versions 0.3.3+! They are currently unsupported by Nomi-CEu and will cause a crash.
+
 1. Install Nomi-CEu, Nightly or Stable/Alpha/Beta
 2. Download [CleanroomMMC](https://github.com/CleanroomMC/Cleanroom/releases) mmc instance zip
 3. In Prism, Import the Downloaded Zip. (See [Nightly Installation](#23-nightly-installation) for how to do this!)
@@ -214,6 +217,9 @@ Note: if you are playing on a server, you can mix and match. For example, your c
 To install Nomi-CEu with Cleanroom, you must first install Java 21. For this, [Adoptium Temerin](https://adoptium.net/en-GB/temurin/archive/) is Recommended, or use [Azul Zulu](https://www.azul.com/downloads/?version=java-21-lts&package=jdk#zulu) for Arm Macs.
 
 #### Installation Procedure
+> [!CAUTION]
+> Do not use CleanroomMC Versions 0.3.3+! They are currently unsupported by Nomi-CEu and will cause a crash.
+
 1. Install Nomi-CEu, Nightly or Stable/Alpha/Beta
 2. Download [CleanroomMMC](https://github.com/CleanroomMC/Cleanroom/releases) installer jar
 3. Run the installer jar (If you are on mac, you may have to [approve it](https://support.apple.com/en-au/guide/mac-help/mh40616/mac))
