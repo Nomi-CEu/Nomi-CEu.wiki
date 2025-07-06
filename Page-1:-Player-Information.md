@@ -102,8 +102,6 @@ Below is the installation instructions for Prism Launcher. The process is simila
 > [!CAUTION]
 > Using the wrong version will lead to your instance crashing!
 
-Using 0.3.4+ 
-
 1. Install Nomi-CEu, Nightly or Stable/Alpha/Beta
 2. Download [CleanroomMMC](https://github.com/CleanroomMC/Cleanroom/releases) mmc instance zip
 3. In Prism, Import the Downloaded Zip. (See [Nightly Installation](#23-nightly-installation) for how to do this!)
