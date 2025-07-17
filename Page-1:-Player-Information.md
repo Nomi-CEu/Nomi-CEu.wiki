@@ -250,7 +250,7 @@ To install Nomi-CEu with Cleanroom, you must first install Java 21. For this, [A
 5. Ignore the warning about files being already present, press OK
 6. Wait for installation to finish
 7. Disable or delete the mods `mixinbooter` & `configanytime`
-8. Add the latest version of [Fugue](https://github.com/CleanroomMC/Fugue/releases)
+8. Add **v0.18.6** ***SPECIFICALLY*** of [Fugue](https://github.com/CleanroomMC/Fugue/releases)
 9. Add the newest version of [Scalar](https://github.com/CleanroomMC/Scalar/releases) (v2.\*, not v3.\*)
 10. Edit your launchscript (`launch.bat` or `launch.sh`):
     - Change the `FORGEJAR` variable to be the name of the Cleanroom Jar (e.g., for Cleanroom 0.2.3 Alpha, `cleanroom-0.2.3-alpha.jar`)
