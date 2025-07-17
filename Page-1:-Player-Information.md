@@ -106,6 +106,11 @@ To install Nomi-CEu with Cleanroom, you must first install Java 21. For this, [A
 > [!CAUTION]
 > Using Fugue Versions that are higher than v0.18.6 will lead to your instance crashing! For maximum stability and compatibility, ONLY use version **v0.18.6**! 
 
+#### Scalar Version Warnings
+
+> [!CAUTION]
+> You must use Scalar versions v2.*, not v3.*! Using v3.* Scalar versions will lead to your instance crashing!
+
 #### Installation Procedure (Prism)
 Below is the installation instructions for Prism Launcher. The process is similar for other launchers; see the [Cleanroom GitHub Page](https://github.com/CleanroomMC/Cleanroom) for more details.
 
@@ -236,10 +241,15 @@ To install Nomi-CEu with Cleanroom, you must first install Java 21. For this, [A
 > [!CAUTION]
 > Using the wrong version will lead to your server crashing!
 
-## Fugue Version Warnings
+#### Fugue Version Warnings
 
 > [!CAUTION]
 > Using Fugue Versions that are higher than v0.18.6 will lead to your server crashing! For maximum stability and compatibility, ONLY use version **v0.18.6**! 
+
+#### Scalar Version Warnings
+
+> [!CAUTION]
+> You must use Scalar versions v2.*, not v3.*! Using v3.* Scalar versions will lead to your server crashing!
 
 #### Installation Procedure
 
@@ -251,7 +261,7 @@ To install Nomi-CEu with Cleanroom, you must first install Java 21. For this, [A
 6. Wait for installation to finish
 7. Disable or delete the mods `mixinbooter` & `configanytime`
 8. Add **v0.18.6** ***SPECIFICALLY*** of [Fugue](https://github.com/CleanroomMC/Fugue/releases)
-9. Add the newest version of [Scalar](https://github.com/CleanroomMC/Scalar/releases) (v2.\*, not v3.\*)
+9. Add the newest version of [Scalar](https://github.com/CleanroomMC/Scalar/releases) **(v2.\*, not v3.\*)**
 10. Edit your launchscript (`launch.bat` or `launch.sh`):
     - Change the `FORGEJAR` variable to be the name of the Cleanroom Jar (e.g., for Cleanroom 0.2.3 Alpha, `cleanroom-0.2.3-alpha.jar`)
 
