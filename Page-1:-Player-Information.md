@@ -98,7 +98,7 @@ To install Nomi-CEu with Cleanroom, you must first install Java 21. For this, [A
 >
 > If you are playing on a nightly version after [`c83250b`](https://github.com/Nomi-CEu/Nomi-CEu/commit/c83250b2873eceb323dc343850a25f2ba5b746e4) *(Sat 14 Jun 11:50pm UTC)* -> Use CleanroomMC Version **0.3.10+** and Fugue Version **v0.19.8+**.
 >
-> For both, you must use Scalar versions v2.\*, not v3.\*.
+> Also, you must use Scalar versions v2.\*, not v3.\*.
 
 > [!CAUTION]
 > Using the wrong versions will lead to your instance crashing!
@@ -230,7 +230,7 @@ To install Nomi-CEu with Cleanroom, you must first install Java 21. For this, [A
 >
 > If you are playing on a nightly version after [`c83250b`](https://github.com/Nomi-CEu/Nomi-CEu/commit/c83250b2873eceb323dc343850a25f2ba5b746e4) *(Sat 14 Jun 11:50pm UTC)* -> Use CleanroomMC Version **0.3.10+** and Fugue Version **v0.19.8+**.
 >
-> For both, you must use Scalar versions v2.\*, not v3.\*.
+> Also, you must use Scalar versions v2.\*, not v3.\*.
 
 > [!CAUTION]
 > Using the wrong versions will lead to your server crashing!
