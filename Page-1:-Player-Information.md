@@ -98,7 +98,7 @@ To install Nomi-CEu with Cleanroom, you must first install Java 21. For this, [A
 >
 > If you are playing on a nightly version after [`c83250b`](https://github.com/Nomi-CEu/Nomi-CEu/commit/c83250b2873eceb323dc343850a25f2ba5b746e4) *(Sat 14 Jun 11:50pm UTC)* -> Use CleanroomMC Version **0.3.10+** and Fugue Version **v0.19.8+**.
 >
-> For both, you must use Scalar versions v2.*, not v3.*.
+> For both, you must use Scalar versions v2.\*, not v3.\*.
 
 > [!CAUTION]
 > Using the wrong versions will lead to your instance crashing!
@@ -223,36 +223,28 @@ Note: if you are playing on a server, you can mix and match. For example, your c
 #### Installing Java 21
 To install Nomi-CEu with Cleanroom, you must first install Java 21. For this, [Adoptium Temerin](https://adoptium.net/en-GB/temurin/archive/) is Recommended, or use [Azul Zulu](https://www.azul.com/downloads/?version=java-21-lts&package=jdk#zulu) for Arm Macs.
 
-#### CleanroomMC Version Warnings
+#### Version Warnings
 
 > [!IMPORTANT]
-> If you are using Stable Nomi-CEu (**1.7.5**) -> Use CleanroomMC Version **0.3.2**.
+> If you are using Stable Nomi-CEu (**1.7.5**) -> Use CleanroomMC Version **0.3.2** and Fugue Version **v0.18.6**.
 >
-> If you are playing on a nightly version after [`c83250b`](https://github.com/Nomi-CEu/Nomi-CEu/commit/c83250b2873eceb323dc343850a25f2ba5b746e4) *(Sat 14 Jun 11:50pm UTC)* -> Use CleanroomMC Version **0.3.4+**.
+> If you are playing on a nightly version after [`c83250b`](https://github.com/Nomi-CEu/Nomi-CEu/commit/c83250b2873eceb323dc343850a25f2ba5b746e4) *(Sat 14 Jun 11:50pm UTC)* -> Use CleanroomMC Version **0.3.10+** and Fugue Version **v0.19.8+**.
+>
+> For both, you must use Scalar versions v2.\*, not v3.\*.
 
 > [!CAUTION]
-> Using the wrong version will lead to your server crashing!
-
-#### Fugue Version Warnings
-
-> [!CAUTION]
-> Using Fugue Versions that are higher than v0.18.6 will lead to your server crashing! For maximum stability and compatibility, ONLY use version **v0.18.6**! 
-
-#### Scalar Version Warnings
-
-> [!CAUTION]
-> You must use Scalar versions v2.*, not v3.*! Using v3.* Scalar versions will lead to your server crashing!
+> Using the wrong versions will lead to your server crashing!
 
 #### Installation Procedure
 
 1. Install Nomi-CEu, Nightly or Stable/Alpha/Beta
-2. Download [CleanroomMMC](https://github.com/CleanroomMC/Cleanroom/releases) installer jar
+2. Download the correct version **(see above)** of [CleanroomMMC](https://github.com/CleanroomMC/Cleanroom/releases) installer jar
 3. Run the installer jar (If you are on mac, you may have to [approve it](https://support.apple.com/en-au/guide/mac-help/mh40616/mac))
 4. Select your extracted server zip folder
 5. Ignore the warning about files being already present, press OK
 6. Wait for installation to finish
 7. Disable or delete the mods `mixinbooter` & `configanytime`
-8. Add **v0.18.6** ***SPECIFICALLY*** of [Fugue](https://github.com/CleanroomMC/Fugue/releases)
+8. Add the correct version **(see above)** of [Fugue](https://github.com/CleanroomMC/Fugue/releases)
 9. Add the newest version of [Scalar](https://github.com/CleanroomMC/Scalar/releases) **(v2.\*, not v3.\*)**
 10. Edit your launchscript (`launch.bat` or `launch.sh`):
     - Change the `FORGEJAR` variable to be the name of the Cleanroom Jar (e.g., for Cleanroom 0.2.3 Alpha, `cleanroom-0.2.3-alpha.jar`)
