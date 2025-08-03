@@ -50,6 +50,7 @@ Welcome to the Nomi-CEu wiki!
 - **[3. Script and Config Contributing](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Contributing-Information#section-3-script-and-config-contributing)**
   - [3.1. Introduction](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Contributing-Information#31-introduction)
   - [3.2. Setting It Up](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Contributing-Information#32-setting-it-up)
+  - [3.3. Groovy Linting](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Contributing-Information#33-groovy-linting)
 - **[4. Translation Contributing](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Contributing-Information#section-4-translation-contributing)**
   - [4.1. Introduction](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Contributing-Information#41-introduction)
   - [4.2. Content Tweaker Translations](https://github.com/Nomi-CEu/Nomi-CEu/wiki/Part-2:-Contributing-Information#42-content-tweaker-translations)
