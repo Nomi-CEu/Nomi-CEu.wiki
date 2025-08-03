@@ -113,6 +113,13 @@ Follow all of these [Guidelines](#13-guidelines).
     - The Random Patches config files, the Server Property files, and the Issue Template files come from templates. Do not edit them. Read [5. Template Information](#section-5-template-information) for details, and how to edit them.
     - Check if your config change needs to be copied over to one, or both, of the same file, in `config-overrides`.
 
+### 3.3: Groovy Linting
+Nomi-CEu uses [npm-groovy-lint](https://www.npmjs.com/package/npm-groovy-lint) to help maintain code quality in our groovy scripts. If the `checks` workflow fails on your PR on the `Check Groovy Scripts` step, use the following steps to try and fix it:
+
+1. Open the workflow, and go to the failed step. There should be info on what rule failed, and where.
+2. If the issue is a simple formatting one (semicolon, space before curly brackets, etc.), you can run `npm run groovyFix` in the `tools` directory to try and auto-fix the issue.
+3. Otherwise, or if the above step fails, go and fix the issue yourself. For more information on a specific rule, check the [CodeNarc documentation](https://codenarc.org/).
+
 ## Section 4: Translation Contributing
 ### 4.1: Introduction
 Translations are an important part of Nomi-CEu. They allow us to reach to people and places that it would otherwise not. This is an especially important contribution, as we cannot do this ourselves.
