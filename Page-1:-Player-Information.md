@@ -146,7 +146,11 @@ An addon mod not included in that list is the [Essential Mod](https://essential.
 You can also add the [Vintage Display Mod](https://www.curseforge.com/minecraft/mc-mods/vintagedisplay) if you wish to have your durability bars be represented as text instead.
 
 #### Config Changes
-You might want to set `B:onDemandAnimatedTextures` to false in `config/loliasm.cfg`. This will fix issues you may have with animated textures, but this could cause lag issues on AMD GPUs with outdated drivers.
+You might want to set `B:onDemandAnimatedTextures` to `false` in `config/loliasm.cfg`. This will fix issues you may have with animated textures, but this could cause lag issues on AMD GPUs with outdated drivers.
+
+If you experience FPS issues in very large worlds, you can try:
+- Changing `B:disableMufflerHatchParticles` to `true` in `config/nomilabs.cfg`, removing particles from muffler hatches
+- Changing `B:assemblyLineParticles` to `true` in `config/gregtech/gregtech.cfg`, removing particles on the side of assembly lines
 
 #### Resource Packs
 There are many resource packs available, which cover some mods that are in Nomi-CEu, or cover custom textures in Nomi-CEu itself. Recommended resource packs include:
