@@ -150,6 +150,7 @@ You might want to set `B:onDemandAnimatedTextures` to false in `config/loliasm.c
 
 #### Resource Packs
 There are many resource packs available, which cover some mods that are in Nomi-CEu, or cover custom textures in Nomi-CEu itself. Recommended resource packs include:
+
 **Faithful Resource Packs (Install in this order)**
 - [Faithful32-GTCEu](https://github.com/marisathewitch/Faithful32-GTCEu) (See README for Installation)
 - [Faithful32-AE2-UEL](https://github.com/AE2-UEL/Faithful32-AE2-UEL)  (See README for Installation)
