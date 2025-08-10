@@ -155,7 +155,8 @@ There are many resource packs available, which cover some mods that are in Nomi-
 - [Faithful Vanilla](https://faithfulpack.net/) (For Vanilla Textures)
 
 **Clarity Resource Packs**
-- [Circuit Retexture CEu](https://github.com/user-attachments/files/17300134/UserNM_GregCEu_Circuit_x32.zip) (Retextures circuits, so its easy to tell what tier it is)
+- [Circuit Retexture CEu](https://github.com/user-attachments/files/17300134/UserNM_GregCEu_Circuit_x32.zip) (Retextures circuits, so its easy to tell what tier it is. Can be applied with GTCEu Indicators (below), but must be placed on top.)
+- [GTCEu Indicators](https://www.curseforge.com/minecraft/texture-packs/gtceum-indicators) (Adds indicators to items to clarify their type (circuits, wafers, batteries, etc. **Make sure you download the version for 1.12!**
 - [Visible Ores v16](https://github.com/marisathewitch/Visible-Ores-GTCEu-1.12.2/blob/main/Visible_Ores_16x16.zip) (Easy to spot ores, 16x16 version)
 - [Visible Ores v32](https://github.com/marisathewitch/Visible-Ores-GTCEu-1.12.2/blob/main/Visible_Ores_32x32.zip) (Easy to spot ores, 32x32 version)
 
