@@ -156,14 +156,15 @@ If you experience FPS issues in very large worlds, you can try:
 There are many resource packs available, which cover some mods that are in Nomi-CEu, or cover custom textures in Nomi-CEu itself. Recommended resource packs include:
 
 **Faithful Resource Packs (Install in this order)**
+- [Faithful32-Nomi-Labs](https://github.com/marisathewitch/Faithful32-NomiLabs) (See README for Installation)
 - [Faithful32-GTCEu](https://github.com/marisathewitch/Faithful32-GTCEu) (See README for Installation)
 - [Faithful32-AE2-UEL](https://github.com/AE2-UEL/Faithful32-AE2-UEL)  (See README for Installation)
-- [Faithful32-Nomi-Labs](https://github.com/marisathewitch/Faithful32-NomiLabs) (See README for Installation)
 - [Faithful32 1.12 Modded](https://github.com/F32Organization/Faithful32-1.12.2) (Base Modded Textures, Apply GTCEu/AE2-UEL Versions Above This)
 - [Faithful Vanilla](https://faithfulpack.net/) (For Vanilla Textures)
 
 **Clarity Resource Packs**
-- [Circuit Retexture CEu](https://github.com/user-attachments/files/17300134/UserNM_GregCEu_Circuit_x32.zip) (Retextures circuits, so its easy to tell what tier it is. Can be applied with GTCEu Indicators (below), but must be placed on top.)
+- [Circuit Retexture CEu](https://github.com/user-attachments/files/21755003/UserNM_GregCEu_Circuit_x32.zip)
+Eu) (Retextures circuits, so its easy to tell what tier it is. Can be applied with GTCEu Indicators (below), but must be placed on top.) *Last Update: 13 Aug 2025; Update Vacuum Tube & Added Universal Circuit Textures*
 - [GTCEu Indicators](https://www.curseforge.com/minecraft/texture-packs/gtceum-indicators) (Adds indicators to items to clarify their type (circuits, wafers, batteries, etc. **Make sure you download the version for 1.12!**
 - [Visible Ores v16](https://github.com/marisathewitch/Visible-Ores-GTCEu-1.12.2/blob/main/Visible_Ores_16x16.zip) (Easy to spot ores, 16x16 version)
 - [Visible Ores v32](https://github.com/marisathewitch/Visible-Ores-GTCEu-1.12.2/blob/main/Visible_Ores_32x32.zip) (Easy to spot ores, 32x32 version)
