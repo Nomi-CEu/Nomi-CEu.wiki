@@ -284,7 +284,11 @@ If you would like to change to this mode, follow the below steps:
 1. Run the `launch.bat` script (Windows) or the `launch.sh` script (Mac/Linux) to launch the server. These two scripts are called the **launchscripts**. (You may have to run `chmod +x launch.sh` on Mac/Linux first)
 2. The first time you do this, the server will crash. To fix this, open the `eula.txt` file, and change the value from false to true.
 
-Note: If you receive an error saying you have the wrong java version installed, make sure your terminal is currently using Java 8 (or Java 21 for Cleanroom Installation) as the default, or customise the launchscript to use the java executable directly. [SDKMAN!](https://sdkman.io/) is recommended for the first option, which runs on Mac, Linux, and Windows through [WSL](https://learn.microsoft.com/en-us/windows/wsl/install), and allows you to change your default java easily, on the fly.
+> [!NOTE]
+> If you receive an error saying you have the wrong java version installed, make sure your terminal is currently using Java 8 (or Java 21 for Cleanroom Installation) as the default, or customise the launchscript to use the java executable directly. [SDKMAN!](https://sdkman.io/) is recommended for the first option, which runs on Mac, Linux, and Windows through [WSL](https://learn.microsoft.com/en-us/windows/wsl/install), and allows you to change your default java easily, on the fly.
+
+> [!NOTE]
+> If your new server crashes, before creating the eula.txt file, with logs like `java.lang.ClassNotFoundException` or `is the code somehow obfuscated?`, try refreshing the server directories. For example, on Mac/Linux, you could run `chown $USER **/*` in that directory.
 
 ### 3.6: Server Options
 - You can set your server RAM by changing the options in the launchscript. These are lines ***16 and 17*** for both launchscripts.
