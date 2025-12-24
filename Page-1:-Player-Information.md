@@ -260,12 +260,14 @@ To install Nomi-CEu with Cleanroom, you must first install Java 21. For this, [A
 
 ### 3.3: Using SpongeForge
 Although Nomi-CEu does not officially support SpongeForge, you should be able to get your server at least running with SpongeForge, with these steps and some debugging:
-1. Download the latest [SpongeForge for 1.12](https://spongepowered.org/downloads/spongeforge?minecraft=1.12.2&offset=0)
+1. Download the latest [SpongeForge for 1.12](https://spongepowered.org/downloads/spongeforge?minecraft=1.12.2&offset=0), and place it in your mods folder
 2. Set `B:threadPriorityFix` to false in `config/loliasm.cfg`
-3. Set `B:"Entity Tracker"` to false in `config/Universal Tweaks - Bugfixes.cfg`
-4. If this still doesn't work, try removing `Alfheim` and/or `Vintage Fix`
+3. Set `B:"Entity Tracker"` and `B:"Chunk Saving"` to false in `config/Universal Tweaks - Bugfixes.cfg`
+4. Remove the mod `Alfheim`
+5. If this still doesn't launch, try removing `Vintage Fix`
 
-However, SpongeForge has a lot of issues with mods, including, at least at the time of writing, issues with obfuscation in Groovy Scripts. 
+> [!CAUTION]
+> SpongeForge will still have issues with Groovy Scripts, which makes the pack basically unplayable! You will have to attempt to fix these errors yourself.
 
 ### 3.4: Changing the Mode
 There is a secondary mode to this game, called Expert Mode. See [the Readme](https://github.com/Nomi-CEu/Nomi-CEu#expert-mode) for more details.
