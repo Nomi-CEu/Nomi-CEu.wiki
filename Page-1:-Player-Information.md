@@ -141,7 +141,7 @@ Nomi-CEu offers integration for some 'Addon Mods', which you can just add to you
 
 See [the Readme](https://github.com/Nomi-CEu/Nomi-CEu#addon-mods) for more details.
 
-Another helpful mod can be[Vintage Display Mod](https://www.curseforge.com/minecraft/mc-mods/vintagedisplay); which changes your durability bars to text.
+Another helpful mod can be the [Vintage Display Mod](https://www.curseforge.com/minecraft/mc-mods/vintagedisplay); which changes your durability bars to text.
 
 A popular mod to add is the [Essential Mod](https://essential.gg/en); to easily open your world to friends. While this is technically compatible, it is **recommended to use [E4MC-Retro](https://www.curseforge.com/minecraft/mc-mods/e4mc-retro) instead**; which is more stable.
 
