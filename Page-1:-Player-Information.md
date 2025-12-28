@@ -162,7 +162,7 @@ There are many resource packs available, which cover some mods that are in Nomi-
 - [Faithful32-Nomi-Labs](https://github.com/marisathewitch/Faithful32-NomiLabs) (See README for Installation)
 - [Faithful32-GTCEu](https://github.com/marisathewitch/Faithful32-GTCEu) (See README for Installation)
 - [Faithful32-AE2-UEL](https://github.com/AE2-UEL/Faithful32-AE2-UEL)  (See README for Installation)
-- [Faithful32 1.12 Modded](https://github.com/Vubsagwer/Faithful-32x-Modded/releases) (Base Modded Textures, Apply GTCEu/AE2-UEL Versions Above This. To install, download the `Source code (zip)` from the latest release)
+- [Faithful32 1.12 Modded](https://github.com/Vubsagwer/Faithful-32x-Modded/releases) (Base Modded Textures, Apply GTCEu/AE2-UEL Versions Above This. To install, download the `Source code (zip)` from the latest release, then unzip it to a folder)
 - [Faithful Vanilla](https://faithfulpack.net/) (For Vanilla Textures)
 
 **Clarity Resource Packs**
