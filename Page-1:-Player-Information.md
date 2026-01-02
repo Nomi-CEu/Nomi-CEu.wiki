@@ -154,7 +154,7 @@ You might want to set `B:onDemandAnimatedTextures` to `false` in `config/loliasm
 If you get stuck on version checks (perhaps due to your country's internet filtering), you can try:
 Go into config/forge.cfg, and change disableVersionCheck in the general category to be false.
 
-See https://github.com/Nomi-CEu/Nomi-CEu/issues/1444 for more details.
+See [#1444](https://github.com/Nomi-CEu/Nomi-CEu/issues/1444) for more details.
 
 If you experience FPS issues in very large worlds, you can try:
 - Changing `B:disableMufflerHatchParticles` to `true` in `config/nomilabs.cfg`, removing particles from muffler hatches
