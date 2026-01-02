@@ -151,6 +151,11 @@ A very nice mod to add is [E4MC-Retro](https://www.curseforge.com/minecraft/mc-m
 #### Config Changes
 You might want to set `B:onDemandAnimatedTextures` to `false` in `config/loliasm.cfg`. This will fix issues you may have with animated textures, but this could cause lag issues on AMD GPUs with outdated drivers.
 
+If you get stuck on version checks (perhaps due to your country's internet filtering), you can try:
+Go into config/forge.cfg, and change disableVersionCheck in the general category to be false.
+
+See https://github.com/Nomi-CEu/Nomi-CEu/issues/1444 for more details.
+
 If you experience FPS issues in very large worlds, you can try:
 - Changing `B:disableMufflerHatchParticles` to `true` in `config/nomilabs.cfg`, removing particles from muffler hatches
 - Changing `B:assemblyLineParticles` to `true` in `config/gregtech/gregtech.cfg`, removing particles on the side of assembly lines
