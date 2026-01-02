@@ -158,7 +158,7 @@ See [#1444](https://github.com/Nomi-CEu/Nomi-CEu/issues/1444) for more details.
 
 If you experience FPS issues in very large worlds, you can try:
 - Changing `B:disableMufflerHatchParticles` to `true` in `config/nomilabs.cfg`, removing particles from muffler hatches
-- Changing `B:assemblyLineParticles` to `true` in `config/gregtech/gregtech.cfg`, removing particles on the side of assembly lines
+- Changing `B:assemblyLineParticles` to `false` in `config/gregtech/gregtech.cfg`, removing particles on the side of assembly lines
 
 #### Resource Packs
 There are many resource packs available, which cover some mods that are in Nomi-CEu, or cover custom textures in Nomi-CEu itself. Recommended resource packs include:
