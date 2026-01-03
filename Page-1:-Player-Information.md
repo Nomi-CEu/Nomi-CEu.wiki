@@ -112,9 +112,8 @@ Below is the installation instructions for Prism Launcher. The process is simila
 4. Edit the instance ➜ `Settings` ➜ `Java Installation` ➜ set to your Java 21 path (/bin/javaw.exe).
 5. Set `Java Arguments` to `-XX:+UseZGC -XX:+ZGenerational`
 6. Copy the `minecraft/` folder from _Nomi-CEu_ to _CleanroomMMC_. Delete existing `minecraft/` or `.minecraft/` folders, if they exist.
-7. Disable or delete the mods `mixinbooter` & `configanytime`
-8. Add the correct version **(see above)** of [Fugue](https://github.com/CleanroomMC/Fugue/releases)
-9. Add the newest version of [Scalar](https://github.com/CleanroomMC/Scalar/releases) **(v2.\*, not v3.\*)**
+7. Add the correct version **(see above)** of [Fugue](https://github.com/CleanroomMC/Fugue/releases)
+8. Add the newest version of [Scalar](https://github.com/CleanroomMC/Scalar/releases) **(v2.\*, not v3.\*)**
 
 ### 2.5: Changing the Mode
 There is a secondary mode to this game, called Expert Mode. See [the Readme](https://github.com/Nomi-CEu/Nomi-CEu#expert-mode) for more details.
@@ -260,10 +259,9 @@ To install Nomi-CEu with Cleanroom, you must first install Java 21. For this, [A
 4. Select your extracted server zip folder
 5. Ignore the warning about files being already present, press OK
 6. Wait for installation to finish
-7. Disable or delete the mods `mixinbooter` & `configanytime`
-8. Add the correct version **(see above)** of [Fugue](https://github.com/CleanroomMC/Fugue/releases)
-9. Add the newest version of [Scalar](https://github.com/CleanroomMC/Scalar/releases) **(v2.\*, not v3.\*)**
-10. Edit your launchscript (`launch.bat` or `launch.sh`):
+7. Add the correct version **(see above)** of [Fugue](https://github.com/CleanroomMC/Fugue/releases)
+8. Add the newest version of [Scalar](https://github.com/CleanroomMC/Scalar/releases) **(v2.\*, not v3.\*)**
+9. Edit your launchscript (`launch.bat` or `launch.sh`):
     - Change the `FORGEJAR` variable to be the name of the Cleanroom Jar (e.g., for Cleanroom 0.2.3 Alpha, `cleanroom-0.2.3-alpha.jar`)
 
 ### 3.3: Using SpongeForge
