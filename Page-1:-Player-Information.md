@@ -49,7 +49,7 @@ Nomi-CEu also requires Java 8 to be installed. There are several options for thi
 
 **Make sure you install one for your operating system and architecture, and install a 64 bit one! If you are using Windows, that means you must install one labelled for `x64`, and the `msi` version.**
 
-- [Adoptium Temurin](https://adoptium.net/en-GB/temurin/releases/?os=any&arch=any&package=jdk&version=8) (Recommended)
+- [Adoptium Temurin](https://adoptium.net/temurin/releases/?os=any&arch=any&package=jdk&version=8) (Recommended)
 - [Azul Zulu](https://www.azul.com/downloads/?version=java-8-lts&package=jdk#zulu) (Recommended for Arm Macs)
 
 You may install a JDK or a JRE version.
@@ -89,7 +89,7 @@ Cleanroom offers multple benefits over a regular install, including faster game 
 Note: if you are playing on a server, you can mix and match. For example, your client can run on Cleanroom, and your server can run normally, or vice versa.
 
 #### Installing Java 21
-To install Nomi-CEu with Cleanroom, you must first install Java 21. For this, [Adoptium Temerin](https://adoptium.net/en-GB/temurin/archive/) is Recommended, or use [Azul Zulu](https://www.azul.com/downloads/?version=java-21-lts&package=jdk#zulu) for Arm Macs.
+To install Nomi-CEu with Cleanroom, you must first install Java 21. For this, [Adoptium Temerin](https://adoptium.net/temurin/releases?version=21&os=any&arch=any) is Recommended, or use [Azul Zulu](https://www.azul.com/downloads/?version=java-21-lts&package=jdk#zulu) for Arm Macs.
 
 #### Version Warnings
 
@@ -237,7 +237,7 @@ Cleanroom offers multiple benefits over a regular install, including faster game
 Note: if you are playing on a server, you can mix and match. For example, your client can run on Cleanroom, and your server can run normally, or vice versa.
 
 #### Installing Java 21
-To install Nomi-CEu with Cleanroom, you must first install Java 21. For this, [Adoptium Temerin](https://adoptium.net/en-GB/temurin/archive/) is Recommended, or use [Azul Zulu](https://www.azul.com/downloads/?version=java-21-lts&package=jdk#zulu) for Arm Macs.
+To install Nomi-CEu with Cleanroom, you must first install Java 21. For this, [Adoptium Temerin](https://adoptium.net/temurin/releases?version=21&os=any&arch=any) is Recommended, or use [Azul Zulu](https://www.azul.com/downloads/?version=java-21-lts&package=jdk#zulu) for Arm Macs.
 
 #### Version Warnings
 
