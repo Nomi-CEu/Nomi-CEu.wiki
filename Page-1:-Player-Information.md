@@ -94,7 +94,7 @@ To install Nomi-CEu with Cleanroom, you must first install Java 21. For this, [A
 #### Version Warnings
 
 > [!IMPORTANT]
-> If you are using the latest version of Nomi-CEu (**v1.7.6+**) -> Use CleanroomMC Version **v0.3.31-v0.4.4** and Fugue Version **v0.22.6+**. Do not use any **v0.5.0+** version of CleanroomMC.
+> If you are using the latest version of Nomi-CEu (**v1.7.6+**) -> Use any CleanroomMC Version from **v0.3.31** to **v0.4.4** and Fugue Version **v0.22.6+**. Do not use any **v0.5.0+** Version of CleanroomMC.
 >
 > If you are using Legacy Nomi-CEu (**1.7.5**) -> Use CleanroomMC Version **0.3.2** and Fugue Version **v0.18.6**.
 >
