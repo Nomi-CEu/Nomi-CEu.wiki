@@ -138,6 +138,9 @@ If you would like to change to this mode, follow the below steps:
 #### Addon Mods
 Nomi-CEu offers integration for some 'Addon Mods', which you can just add to your instance, and their recipes will be adjusted.
 
+> [!IMPORTANT]
+> If you intend to use [AE2 Fluid Crafting Rework Unofficial](https://www.curseforge.com/minecraft/mc-mods/ae2fluidcraft-rework-unofficial) instead of AE2 Fluid Crafting Rework, you can do this without issues, but make sure you use the **v2.7.9**. **v2.7.10+** will **not** work.
+
 See [the Readme](https://github.com/Nomi-CEu/Nomi-CEu#addon-mods) for more details.
 
 Another helpful mod can be the [Vintage Display Mod](https://www.curseforge.com/minecraft/mc-mods/vintagedisplay); which changes your durability bars to text.
